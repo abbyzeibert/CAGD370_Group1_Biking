@@ -5480,3 +5480,6 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.11.19-09.08.49:394][729]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
 [2026.11.19-09.08.49:395][729]LogXGEController: Cleaning working directory: C:/Users/tophe/AppData/Local/Temp/UnrealXGEWorkingDir/
 [2026.11.19-09.08.49:420][729]LogPakFile: Destroying PakPlatformFile
+[2026.11.19-09.09.05:614][729]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.11.19-09.09.05:894][729]LogExit: Exiting.
+[2026.11.19-09.09.05:981][729]Log file closed, 11/19/26 01:09:05
