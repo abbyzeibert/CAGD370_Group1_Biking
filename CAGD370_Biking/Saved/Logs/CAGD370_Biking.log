@@ -30585,3 +30585,6 @@ Make sure '/Game/_Abbys_Work/Blueprints/BP_Bike.BP_Bike_C' has been compiled for
 [2026.12.08-19.14.59:802][923]RenderDocPlugin: plugin has been unloaded.
 [2026.12.08-19.14.59:822][923]LogXGEController: Cleaning working directory: C:/Users/tophe/AppData/Local/Temp/UnrealXGEWorkingDir/
 [2026.12.08-19.14.59:832][923]LogPakFile: Destroying PakPlatformFile
+[2026.12.08-19.15.19:678][923]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.12.08-19.15.20:645][923]LogExit: Exiting.
+[2026.12.08-19.15.20:797][923]Log file closed, 12/08/26 11:15:20
