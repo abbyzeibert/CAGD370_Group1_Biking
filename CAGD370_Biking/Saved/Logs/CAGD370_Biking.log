@@ -7545,3 +7545,1235 @@ LogInit: Object subsystem initialized
 [2026.12.08-19.28.59:408][270]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
 [2026.12.08-19.28.59:413][270]LogUObjectHash: Compacting FUObjectHashTables data took   1.40ms
 [2026.12.08-19.28.59:448][271]LogPlayLevel: Display: Destroying online subsystem :Context_33
+[2026.12.08-19.29.52:769][816]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4390.703613
+[2026.12.08-19.29.52:924][829]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.08-19.29.52:924][829]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4390.846191, Update Interval: 326.413757
+[2026.12.08-19.30.36:156][123]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.08-19.30.36:183][123]LogFileHelpers: Saving Package: /Game/_Abbys_Work/Blueprints/BP_RaceManager
+[2026.12.08-19.30.36:184][123]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/_Abbys_Work/Blueprints/BP_RaceManager] ([2] browsable assets)...
+[2026.12.08-19.30.36:184][123]OBJ SavePackage: Finished generating thumbnails for package [/Game/_Abbys_Work/Blueprints/BP_RaceManager]
+[2026.12.08-19.30.36:209][123]LogSavePackage: Moving output files for package: /Game/_Abbys_Work/Blueprints/BP_RaceManager
+[2026.12.08-19.30.36:209][123]LogSavePackage: Moving '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/BP_RaceManager1A99F66E4F5676AE8FC6EF98D0DBEE6E.tmp' to '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Content/_Abbys_Work/Blueprints/BP_RaceManager.uasset'
+[2026.12.08-19.30.36:216][123]LogFileHelpers: InternalPromptForCheckoutAndSave took 60.145 ms (total: 3.33 sec)
+[2026.12.08-19.30.36:242][123]LogContentValidation: Enabled validators:
+[2026.12.08-19.30.36:242][123]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.08-19.30.36:242][123]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.08-19.30.36:242][123]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.08-19.30.36:242][123]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.08-19.30.36:242][123]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.08-19.30.36:242][123]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.08-19.30.36:242][123]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.08-19.30.36:242][123]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.08-19.30.36:242][123]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.08-19.30.36:242][123]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.08-19.30.36:242][123]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.08-19.30.36:242][123]AssetCheck: /Game/_Abbys_Work/Blueprints/BP_RaceManager Validating asset
+[2026.12.08-19.30.36:242][123]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.08-19.30.36:242][123]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.08-19.30.36:242][123]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.08-19.30.36:242][123]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.08-19.30.36:242][123]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.08-19.30.36:242][123]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.08-19.30.36:242][123]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.08-19.30.36:242][123]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.08-19.30.36:242][123]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.08-19.30.36:242][123]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.08-19.30.44:988][ 86]LogUObjectHash: Compacting FUObjectHashTables data took   1.18ms
+[2026.12.08-19.30.44:996][ 86]LogStreaming: Display: FlushAsyncLoading(628): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.08-19.30.45:036][ 86]LogStaticMesh: Display: Building static mesh sm_checkpoint (Required Memory Estimate: 0.083967 MB)...
+[2026.12.08-19.30.45:037][ 86]LogStaticMesh: Adjacency [0.00s], tris: 56, UVs 1
+[2026.12.08-19.30.45:037][ 86]LogStaticMesh: Clustering [0.00s]. Ratio: 1.000000
+[2026.12.08-19.30.45:037][ 86]LogStaticMesh: Leaves [0.00s]
+[2026.12.08-19.30.45:037][ 86]LogStaticMesh: Reduce [0.00s]
+[2026.12.08-19.30.45:037][ 86]LogStaticMesh: Fallback [0.00s], num tris: 56
+[2026.12.08-19.30.45:037][ 86]LogStaticMesh: Fallback [0.00s], num tris: 56
+[2026.12.08-19.30.45:037][ 86]LogStaticMesh: ConstrainClusters:
+[2026.12.08-19.30.45:037][ 86]LogStaticMesh:   Input: 1 Clusters, 56 Triangles and 90 Vertices
+[2026.12.08-19.30.45:037][ 86]LogStaticMesh:   Output without splits: 1 Clusters, 56 Triangles and 90 Vertices
+[2026.12.08-19.30.45:038][ 86]LogStaticMesh:   Output with splits: 1 Clusters, 56 Triangles and 90 Vertices
+[2026.12.08-19.30.45:038][ 86]LogStaticMesh: Material Stats - Unique Materials: 2, Fast Path Clusters: 1, Slow Path Clusters: 0, 1 Material: 0, 2 Materials: 1, 3 Materials: 0, At Least 4 Materials: 0
+[2026.12.08-19.30.45:038][ 86]LogStaticMesh: WritePages: 1
+[2026.12.08-19.30.45:038][ 86]LogStaticMesh:   Root: GPU size: 1216 bytes. 1 Pages. 1216.000 bytes per page (3.711% utilization).
+[2026.12.08-19.30.45:038][ 86]LogStaticMesh:   Streaming: 0 bytes.
+[2026.12.08-19.30.45:038][ 86]LogStaticMesh:   Page data disk size: 1396 bytes. Fixup data size: 56 bytes.
+[2026.12.08-19.30.45:038][ 86]LogStaticMesh:   Total GPU size: 1216 bytes, Total disk size: 1452 bytes.
+[2026.12.08-19.30.45:038][ 86]LogStaticMesh: Encode [0.00s]
+[2026.12.08-19.30.45:038][ 86]LogStaticMesh: NaniteBuild [0.00s]
+[2026.12.08-19.30.45:038][ 86]LogTexture: Display: Building texture TwoD: /Game/_Abbys_Work/Levels/TutorialMap.TutorialMap:PersistentLevel.Landscape_0.Heightmap_2 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.08-19.30.45:038][ 86]LogTexture: Display: Building texture TwoD: /Game/_Abbys_Work/Levels/TutorialMap.TutorialMap:PersistentLevel.Landscape_0.Heightmap_1 (BGRA8, 512x64 x1x1x1) (Required Memory Estimate: 2.124985 MB), EncodeSpeed: Fast
+[2026.12.08-19.30.45:038][ 86]LogTexture: Display: Building texture TwoD: /Game/_Abbys_Work/Levels/TutorialMap.TutorialMap:PersistentLevel.Landscape_0.Heightmap_0 (BGRA8, 512x64 x1x1x1) (Required Memory Estimate: 2.166668 MB), EncodeSpeed: Fast
+[2026.12.08-19.30.45:038][ 86]LogTexture: Display: Building texture TwoD: /Game/_Abbys_Work/Levels/TutorialMap.TutorialMap:PersistentLevel.Landscape_0.Heightmap_3 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.140617 MB), EncodeSpeed: Fast
+[2026.12.08-19.30.45:038][ 86]LogTexture: Display: Building texture TwoD: /Game/_Abbys_Work/Levels/TutorialMap.TutorialMap:PersistentLevel.Landscape_0.Heightmap_4 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.08-19.30.45:038][ 86]LogTexture: Display: Building texture TwoD: /Game/_Abbys_Work/Levels/TutorialMap.TutorialMap:PersistentLevel.Landscape_0.Heightmap_5 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.140617 MB), EncodeSpeed: Fast
+[2026.12.08-19.30.45:039][ 86]LogStaticMesh: Built static mesh [0.00s] /Game/_Diegos_Work/_assets/_models/sm_checkpoint.sm_checkpoint
+[2026.12.08-19.30.45:043][ 86]LogChaosDD: Creating Chaos Debug Draw Scene for world TutorialMap
+[2026.12.08-19.30.45:076][ 86]LogAssetEditorSubsystem: Opening Asset editor for World /Game/_Abbys_Work/Levels/TutorialMap.TutorialMap
+[2026.12.08-19.30.45:076][ 86]Cmd: MAP LOAD FILE="../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Content/_Abbys_Work/Levels/TutorialMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.12.08-19.30.45:124][ 86]LogWorld: UWorld::CleanupWorld for MovementTestMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.30.45:124][ 86]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.30.45:160][ 86]LogAudio: Display: Audio Device unregistered from world 'MovementTestMap'.
+[2026.12.08-19.30.45:169][ 86]LogUObjectHash: Compacting FUObjectHashTables data took   1.51ms
+[2026.12.08-19.30.45:215][ 86]LogWorld: UWorld::CleanupWorld for TutorialMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.30.45:216][ 86]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.30.45:253][ 86]LogUObjectHash: Compacting FUObjectHashTables data took   1.44ms
+[2026.12.08-19.30.45:287][ 86]LogUObjectHash: Compacting FUObjectHashTables data took   1.33ms
+[2026.12.08-19.30.45:376][ 86]LogAudio: Display: Audio Device (ID: 1) registered with world 'TutorialMap'.
+[2026.12.08-19.30.45:376][ 86]LogChaosDD: Creating Chaos Debug Draw Scene for world TutorialMap
+[2026.12.08-19.30.45:400][ 86]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.12.08-19.30.45:438][ 86]LogUObjectHash: Compacting FUObjectHashTables data took   1.35ms
+[2026.12.08-19.30.45:451][ 86]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.12.08-19.30.45:451][ 86]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.071ms to complete.
+[2026.12.08-19.30.45:544][ 87]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.30.46:861][238]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.08-19.30.46:869][238]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.08-19.30.46:869][238]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.08-19.30.46:869][238]LogPlayLevel: Creating play world package: /Game/_Abbys_Work/Levels/UEDPIE_0_TutorialMap
+[2026.12.08-19.30.46:878][238]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009504s)
+[2026.12.08-19.30.46:878][238]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_Abbys_Work/Levels/TutorialMap.TutorialMap to /Game/_Abbys_Work/Levels/UEDPIE_0_TutorialMap.TutorialMap (0.009595s)
+[2026.12.08-19.30.46:913][238]LogUObjectHash: Compacting FUObjectHashTables data took   1.51ms
+[2026.12.08-19.30.46:917][238]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV2Scores.sav' error.
+[2026.12.08-19.30.46:917][238]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV3Scores.sav' error.
+[2026.12.08-19.30.46:917][238]LogChaosDD: Creating Chaos Debug Draw Scene for world TutorialMap
+[2026.12.08-19.30.46:919][238]LogPlayLevel: PIE: World Init took: (0.001885s)
+[2026.12.08-19.30.46:919][238]LogAudio: Display: Creating Audio Device:                 Id: 27, Scope: Unique, Realtime: True
+[2026.12.08-19.30.46:919][238]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.08-19.30.46:919][238]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.08-19.30.46:919][238]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.08-19.30.46:919][238]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.08-19.30.46:919][238]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.08-19.30.46:919][238]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.08-19.30.46:919][238]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.08-19.30.46:919][238]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.08-19.30.46:919][238]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.08-19.30.46:919][238]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.08-19.30.46:919][238]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.08-19.30.46:919][238]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.08-19.30.46:919][238]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.08-19.30.46:923][238]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.30.46:924][238]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.30.46:926][238]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.30.46:929][238]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.08-19.30.46:930][238]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.08-19.30.46:930][238]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.08-19.30.46:930][238]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.08-19.30.46:934][238]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.08-19.30.46:934][238]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.08-19.30.46:934][238]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.08-19.30.46:934][238]LogAudioMixer: Display: Using Audio Hardware Device ASUS VG34V (NVIDIA High Definition Audio)
+[2026.12.08-19.30.46:935][238]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.08-19.30.46:935][238]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.08-19.30.46:935][238]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.08-19.30.46:935][238]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=27
+[2026.12.08-19.30.46:937][238]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=27
+[2026.12.08-19.30.46:938][238]LogInit: FAudioDevice initialized with ID 27.
+[2026.12.08-19.30.46:938][238]LogAudio: Display: Audio Device (ID: 27) registered with world 'TutorialMap'.
+[2026.12.08-19.30.46:938][238]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 27
+[2026.12.08-19.30.46:939][238]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.30.46:944][238]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.30.46:946][238]LogWorld: Bringing World /Game/_Abbys_Work/Levels/UEDPIE_0_TutorialMap.TutorialMap up for play (max tick rate 0) at 2026.12.08-11.30.46
+[2026.12.08-19.30.46:946][238]LogWorld: Bringing up level for play took: 0.002957
+[2026.12.08-19.30.46:949][238]LogOnline: OSS: Created online subsystem instance for: :Context_34
+[2026.12.08-19.30.46:950][238]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.08-19.30.46:950][238]LogBlueprintUserMessages: [BP_Bike_C_1] Race Started!
+[2026.12.08-19.30.46:951][238]PIE: Server logged in
+[2026.12.08-19.30.46:954][238]PIE: Play in editor total start time 0.085 seconds.
+[2026.12.08-19.30.46:955][238]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.30.46:955][238]LogBlueprintUserMessages: [BP_Bike_C_1] 0
+[2026.12.08-19.30.46:977][239]LogBlueprintUserMessages: [BP_RaceManager_C_1] 0
+[2026.12.08-19.30.46:977][239]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CapturePermanently
+[2026.12.08-19.30.46:986][239]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.30.47:860][340]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.30.47:970][352]LogBlueprintUserMessages: [BP_RaceManager_C_1] GO!
+[2026.12.08-19.30.47:970][352]LogBlueprintUserMessages: [BP_Bike_C_1] Race Started!
+[2026.12.08-19.30.47:971][352]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'LevelMusic'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.30.59:322][689]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.30.59:322][689]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.30.59:322][689]LogBlueprintUserMessages: [BP_Bike_C_1] 250
+[2026.12.08-19.31.04:270][278]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.31.04:270][278]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.31.04:270][278]LogBlueprintUserMessages: [BP_Bike_C_1] Left Spin
+[2026.12.08-19.31.04:270][278]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.31.04:270][278]LogBlueprintUserMessages: [BP_Bike_C_1] 1000
+[2026.12.08-19.31.18:773][992]LogBlueprintUserMessages: [BP_Bike_C_1] Race Ended!
+[2026.12.08-19.31.18:774][992]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:18:22
+[2026.12.08-19.31.18:774][992]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:16:27
+[2026.12.08-19.31.18:774][992]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:03:08
+[2026.12.08-19.31.18:774][992]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:02:19
+[2026.12.08-19.31.18:775][992]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.31.54:835][278]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/_Tophers_Work/_Levels/LV_MainMenu"
+[2026.12.08-19.31.54:835][278]LogNet: Browse: /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.31.54:835][278]LogLoad: LoadMap: /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.31.54:835][278]LogWorld: BeginTearingDown for /Game/_Abbys_Work/Levels/UEDPIE_0_TutorialMap
+[2026.12.08-19.31.54:836][278]LogWorld: UWorld::CleanupWorld for TutorialMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.31.54:837][278]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.31.54:909][278]LogAudio: Display: Audio Device unregistered from world 'TutorialMap'.
+[2026.12.08-19.31.54:912][278]LogUObjectHash: Compacting FUObjectHashTables data took   1.48ms
+[2026.12.08-19.31.54:915][278]LogStreaming: Display: FlushAsyncLoading(630): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.08-19.31.54:916][278]LogAudio: Display: Audio Device (ID: 27) registered with world 'LV_MainMenu'.
+[2026.12.08-19.31.54:916][278]LogChaosDD: Creating Chaos Debug Draw Scene for world LV_MainMenu
+[2026.12.08-19.31.54:917][278]LogPlayLevel: PIE: World Init took: (0.001633s)
+[2026.12.08-19.31.54:917][278]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.31.54:918][278]LogWorld: Bringing World /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu.LV_MainMenu up for play (max tick rate 0) at 2026.12.08-11.31.54
+[2026.12.08-19.31.54:918][278]LogWorld: Bringing up level for play took: 0.000488
+[2026.12.08-19.31.54:918][278]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.08-19.31.54:919][278]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.08-19.31.54:919][278]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.08-19.31.54:919][278]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.08-19.31.54:919][278]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.31.54:919][278]LogLoad: Took 0.084456 seconds to LoadMap(/Game/_Tophers_Work/_Levels/LV_MainMenu)
+[2026.12.08-19.31.54:919][278]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.31.54:922][278]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.31.56:268][435]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.31.56:268][435]LogWorld: BeginTearingDown for /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu
+[2026.12.08-19.31.56:268][435]LogWorld: UWorld::CleanupWorld for LV_MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.31.56:269][435]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.31.56:269][435]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.08-19.31.56:275][435]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.31.56:308][435]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.31.56:308][435]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 27
+[2026.12.08-19.31.56:309][435]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=27, StreamState=4
+[2026.12.08-19.31.56:314][435]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.08-19.31.56:320][435]LogUObjectHash: Compacting FUObjectHashTables data took   1.42ms
+[2026.12.08-19.31.56:359][436]LogPlayLevel: Display: Destroying online subsystem :Context_34
+[2026.12.08-19.33.14:284][128]LogBlueprint: Compiling Blueprint '/Game/_Abbys_Work/Blueprints/BP_RaceManager.BP_RaceManager'
+[2026.12.08-19.33.14:359][128]LogUObjectHash: Compacting FUObjectHashTables data took   1.71ms
+[2026.12.08-19.33.15:134][171]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.08-19.33.15:161][171]LogFileHelpers: Saving Package: /Game/_Abbys_Work/Blueprints/BP_RaceManager
+[2026.12.08-19.33.15:161][171]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/_Abbys_Work/Blueprints/BP_RaceManager] ([2] browsable assets)...
+[2026.12.08-19.33.15:161][171]OBJ SavePackage: Finished generating thumbnails for package [/Game/_Abbys_Work/Blueprints/BP_RaceManager]
+[2026.12.08-19.33.15:186][171]LogSavePackage: Moving output files for package: /Game/_Abbys_Work/Blueprints/BP_RaceManager
+[2026.12.08-19.33.15:186][171]LogSavePackage: Moving '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/BP_RaceManager4A8992C64EA2461EFEC128A3A212D99E.tmp' to '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Content/_Abbys_Work/Blueprints/BP_RaceManager.uasset'
+[2026.12.08-19.33.15:194][171]LogFileHelpers: InternalPromptForCheckoutAndSave took 60.627 ms (total: 3.39 sec)
+[2026.12.08-19.33.15:221][171]LogContentValidation: Enabled validators:
+[2026.12.08-19.33.15:221][171]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.08-19.33.15:221][171]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.08-19.33.15:221][171]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.08-19.33.15:221][171]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.08-19.33.15:221][171]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.08-19.33.15:221][171]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.08-19.33.15:221][171]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.08-19.33.15:221][171]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.08-19.33.15:221][171]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.08-19.33.15:221][171]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.08-19.33.15:221][171]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.08-19.33.15:221][171]AssetCheck: /Game/_Abbys_Work/Blueprints/BP_RaceManager Validating asset
+[2026.12.08-19.33.15:221][171]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.08-19.33.15:221][171]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.08-19.33.15:221][171]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.08-19.33.15:221][171]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.08-19.33.15:221][171]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.08-19.33.15:221][171]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.08-19.33.15:221][171]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.08-19.33.15:221][171]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.08-19.33.15:221][171]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.08-19.33.15:221][171]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.08-19.33.25:278][903]LogBlueprint: Compiling Blueprint '/Game/_Abbys_Work/Blueprints/BP_RaceManager.BP_RaceManager'
+[2026.12.08-19.33.25:353][903]LogUObjectHash: Compacting FUObjectHashTables data took   1.42ms
+[2026.12.08-19.33.25:957][937]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.08-19.33.25:979][937]LogFileHelpers: Saving Package: /Game/_Abbys_Work/Blueprints/BP_RaceManager
+[2026.12.08-19.33.25:979][937]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/_Abbys_Work/Blueprints/BP_RaceManager] ([2] browsable assets)...
+[2026.12.08-19.33.25:979][937]OBJ SavePackage: Finished generating thumbnails for package [/Game/_Abbys_Work/Blueprints/BP_RaceManager]
+[2026.12.08-19.33.26:003][937]LogSavePackage: Moving output files for package: /Game/_Abbys_Work/Blueprints/BP_RaceManager
+[2026.12.08-19.33.26:003][937]LogSavePackage: Moving '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/BP_RaceManager25B51F584AB6D780FD41358960930727.tmp' to '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Content/_Abbys_Work/Blueprints/BP_RaceManager.uasset'
+[2026.12.08-19.33.26:010][937]LogFileHelpers: InternalPromptForCheckoutAndSave took 54.754 ms (total: 3.45 sec)
+[2026.12.08-19.33.26:038][937]LogContentValidation: Enabled validators:
+[2026.12.08-19.33.26:038][937]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.08-19.33.26:038][937]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.08-19.33.26:038][937]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.08-19.33.26:038][937]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.08-19.33.26:038][937]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.08-19.33.26:038][937]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.08-19.33.26:038][937]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.08-19.33.26:038][937]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.08-19.33.26:038][937]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.08-19.33.26:038][937]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.08-19.33.26:038][937]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.08-19.33.26:038][937]AssetCheck: /Game/_Abbys_Work/Blueprints/BP_RaceManager Validating asset
+[2026.12.08-19.33.26:038][937]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.08-19.33.26:038][937]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.08-19.33.26:038][937]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.08-19.33.26:038][937]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.08-19.33.26:038][937]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.08-19.33.26:038][937]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.08-19.33.26:038][937]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.08-19.33.26:038][937]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.08-19.33.26:038][937]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.08-19.33.26:038][937]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.08-19.33.36:932][740]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.08-19.33.36:941][740]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.08-19.33.36:941][740]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.08-19.33.36:941][740]LogPlayLevel: Creating play world package: /Game/_Abbys_Work/Levels/UEDPIE_0_TutorialMap
+[2026.12.08-19.33.36:951][740]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009240s)
+[2026.12.08-19.33.36:951][740]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_Abbys_Work/Levels/TutorialMap.TutorialMap to /Game/_Abbys_Work/Levels/UEDPIE_0_TutorialMap.TutorialMap (0.009279s)
+[2026.12.08-19.33.36:984][740]LogUObjectHash: Compacting FUObjectHashTables data took   1.38ms
+[2026.12.08-19.33.36:991][740]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV2Scores.sav' error.
+[2026.12.08-19.33.36:991][740]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV3Scores.sav' error.
+[2026.12.08-19.33.36:991][740]LogChaosDD: Creating Chaos Debug Draw Scene for world TutorialMap
+[2026.12.08-19.33.36:993][740]LogPlayLevel: PIE: World Init took: (0.001965s)
+[2026.12.08-19.33.36:993][740]LogAudio: Display: Creating Audio Device:                 Id: 28, Scope: Unique, Realtime: True
+[2026.12.08-19.33.36:993][740]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.08-19.33.36:993][740]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.08-19.33.36:993][740]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.08-19.33.36:993][740]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.08-19.33.36:993][740]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.08-19.33.36:993][740]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.08-19.33.36:993][740]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.08-19.33.36:993][740]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.08-19.33.36:993][740]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.08-19.33.36:993][740]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.08-19.33.36:993][740]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.08-19.33.36:993][740]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.08-19.33.36:993][740]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.08-19.33.36:997][740]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.33.36:998][740]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.33.36:999][740]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.33.37:003][740]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.08-19.33.37:003][740]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.08-19.33.37:003][740]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.08-19.33.37:004][740]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.08-19.33.37:007][740]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.08-19.33.37:007][740]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.08-19.33.37:007][740]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.08-19.33.37:007][740]LogAudioMixer: Display: Using Audio Hardware Device ASUS VG34V (NVIDIA High Definition Audio)
+[2026.12.08-19.33.37:007][740]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.08-19.33.37:007][740]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.08-19.33.37:007][740]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.08-19.33.37:008][740]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=28
+[2026.12.08-19.33.37:009][740]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=28
+[2026.12.08-19.33.37:010][740]LogInit: FAudioDevice initialized with ID 28.
+[2026.12.08-19.33.37:010][740]LogAudio: Display: Audio Device (ID: 28) registered with world 'TutorialMap'.
+[2026.12.08-19.33.37:010][740]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 28
+[2026.12.08-19.33.37:011][740]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.33.37:015][740]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.33.37:018][740]LogWorld: Bringing World /Game/_Abbys_Work/Levels/UEDPIE_0_TutorialMap.TutorialMap up for play (max tick rate 0) at 2026.12.08-11.33.37
+[2026.12.08-19.33.37:018][740]LogWorld: Bringing up level for play took: 0.002901
+[2026.12.08-19.33.37:020][740]LogOnline: OSS: Created online subsystem instance for: :Context_35
+[2026.12.08-19.33.37:020][740]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.08-19.33.37:022][740]LogBlueprintUserMessages: [BP_Bike_C_1] Race Started!
+[2026.12.08-19.33.37:022][740]PIE: Server logged in
+[2026.12.08-19.33.37:025][740]PIE: Play in editor total start time 0.084 seconds.
+[2026.12.08-19.33.37:026][740]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.33.37:026][740]LogBlueprintUserMessages: [BP_Bike_C_1] 0
+[2026.12.08-19.33.37:041][741]LogBlueprintUserMessages: [BP_RaceManager_C_1] 0
+[2026.12.08-19.33.37:041][741]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CapturePermanently
+[2026.12.08-19.33.37:057][741]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.33.37:641][808]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.33.38:035][854]LogBlueprintUserMessages: [BP_RaceManager_C_1] GO!
+[2026.12.08-19.33.38:035][854]LogBlueprintUserMessages: [BP_Bike_C_1] Race Started!
+[2026.12.08-19.33.38:037][854]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'LevelMusic'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.33.49:165][166]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.33.49:165][166]LogBlueprintUserMessages: [BP_Bike_C_1] 0
+[2026.12.08-19.33.54:084][754]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.33.54:084][754]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.33.54:084][754]LogBlueprintUserMessages: [BP_Bike_C_1] Left Spin
+[2026.12.08-19.33.54:084][754]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.33.54:084][754]LogBlueprintUserMessages: [BP_Bike_C_1] Left Spin
+[2026.12.08-19.33.54:084][754]LogBlueprintUserMessages: [BP_Bike_C_1] 1000
+[2026.12.08-19.33.57:013][104]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.33.57:013][104]LogBlueprintUserMessages: [BP_Bike_C_1] X2 Right Spin
+[2026.12.08-19.33.57:013][104]LogBlueprintUserMessages: [BP_Bike_C_1] 1375
+[2026.12.08-19.34.08:567][463]LogBlueprintUserMessages: [BP_Bike_C_1] Race Ended!
+[2026.12.08-19.34.08:569][463]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:18:22
+[2026.12.08-19.34.08:569][463]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:18:05
+[2026.12.08-19.34.08:569][463]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:16:27
+[2026.12.08-19.34.08:569][463]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:03:08
+[2026.12.08-19.34.08:569][463]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:02:19
+[2026.12.08-19.34.08:570][463]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.34.15:090][232]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.34.15:090][232]LogWorld: BeginTearingDown for /Game/_Abbys_Work/Levels/UEDPIE_0_TutorialMap
+[2026.12.08-19.34.15:091][232]LogWorld: UWorld::CleanupWorld for TutorialMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.34.15:091][232]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.34.15:093][232]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.08-19.34.15:100][232]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.34.15:132][232]LogAudio: Display: Audio Device unregistered from world 'TutorialMap'.
+[2026.12.08-19.34.15:133][232]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 28
+[2026.12.08-19.34.15:133][232]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=28, StreamState=4
+[2026.12.08-19.34.15:137][232]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.08-19.34.15:140][232]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.34.15:144][232]LogUObjectHash: Compacting FUObjectHashTables data took   1.53ms
+[2026.12.08-19.34.15:183][233]LogPlayLevel: Display: Destroying online subsystem :Context_35
+[2026.12.08-19.34.27:390][378]LogUObjectHash: Compacting FUObjectHashTables data took   1.35ms
+[2026.12.08-19.34.27:395][378]LogStreaming: Display: FlushAsyncLoading(631): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.08-19.34.27:397][378]LogChaosDD: Creating Chaos Debug Draw Scene for world LV_MainMenu
+[2026.12.08-19.34.27:399][378]LogAssetEditorSubsystem: Opening Asset editor for World /Game/_Tophers_Work/_Levels/LV_MainMenu.LV_MainMenu
+[2026.12.08-19.34.27:399][378]Cmd: MAP LOAD FILE="../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Content/_Tophers_Work/_Levels/LV_MainMenu.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.12.08-19.34.27:420][378]LogWorld: UWorld::CleanupWorld for TutorialMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.34.27:420][378]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.34.27:455][378]LogAudio: Display: Audio Device unregistered from world 'TutorialMap'.
+[2026.12.08-19.34.27:458][378]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2026.12.08-19.34.27:461][378]LogWorld: UWorld::CleanupWorld for LV_MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.34.27:461][378]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.34.27:493][378]LogUObjectHash: Compacting FUObjectHashTables data took   1.25ms
+[2026.12.08-19.34.27:551][378]LogUObjectHash: Compacting FUObjectHashTables data took   1.31ms
+[2026.12.08-19.34.27:555][378]LogAudio: Display: Audio Device (ID: 1) registered with world 'LV_MainMenu'.
+[2026.12.08-19.34.27:555][378]LogChaosDD: Creating Chaos Debug Draw Scene for world LV_MainMenu
+[2026.12.08-19.34.27:570][378]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.12.08-19.34.27:602][378]LogUObjectHash: Compacting FUObjectHashTables data took   1.14ms
+[2026.12.08-19.34.27:614][378]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.12.08-19.34.27:614][378]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.065ms to complete.
+[2026.12.08-19.34.27:646][379]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.34.28:773][511]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.08-19.34.28:780][511]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.08-19.34.28:780][511]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.08-19.34.28:780][511]LogPlayLevel: Creating play world package: /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu
+[2026.12.08-19.34.28:782][511]LogPlayLevel: PIE: StaticDuplicateObject took: (0.000734s)
+[2026.12.08-19.34.28:782][511]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_Tophers_Work/_Levels/LV_MainMenu.LV_MainMenu to /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu.LV_MainMenu (0.000769s)
+[2026.12.08-19.34.28:815][511]LogUObjectHash: Compacting FUObjectHashTables data took   1.67ms
+[2026.12.08-19.34.28:818][511]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV1Scores.sav' error.
+[2026.12.08-19.34.28:818][511]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV2Scores.sav' error.
+[2026.12.08-19.34.28:818][511]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV3Scores.sav' error.
+[2026.12.08-19.34.28:818][511]LogChaosDD: Creating Chaos Debug Draw Scene for world LV_MainMenu
+[2026.12.08-19.34.28:819][511]LogPlayLevel: PIE: World Init took: (0.001724s)
+[2026.12.08-19.34.28:819][511]LogAudio: Display: Creating Audio Device:                 Id: 29, Scope: Unique, Realtime: True
+[2026.12.08-19.34.28:819][511]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.08-19.34.28:819][511]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.08-19.34.28:819][511]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.08-19.34.28:819][511]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.08-19.34.28:819][511]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.08-19.34.28:819][511]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.08-19.34.28:819][511]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.08-19.34.28:819][511]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.08-19.34.28:819][511]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.08-19.34.28:819][511]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.08-19.34.28:819][511]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.08-19.34.28:819][511]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.08-19.34.28:819][511]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.08-19.34.28:823][511]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.34.28:824][511]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.34.28:825][511]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.34.28:830][511]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.08-19.34.28:830][511]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.08-19.34.28:830][511]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.08-19.34.28:831][511]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.08-19.34.28:834][511]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.08-19.34.28:834][511]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.08-19.34.28:835][511]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.08-19.34.28:835][511]LogAudioMixer: Display: Using Audio Hardware Device ASUS VG34V (NVIDIA High Definition Audio)
+[2026.12.08-19.34.28:835][511]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.08-19.34.28:835][511]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.08-19.34.28:835][511]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.08-19.34.28:835][511]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=29
+[2026.12.08-19.34.28:837][511]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=29
+[2026.12.08-19.34.28:838][511]LogInit: FAudioDevice initialized with ID 29.
+[2026.12.08-19.34.28:838][511]LogAudio: Display: Audio Device (ID: 29) registered with world 'LV_MainMenu'.
+[2026.12.08-19.34.28:838][511]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 29
+[2026.12.08-19.34.28:838][511]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.34.28:842][511]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.34.28:842][511]LogWorld: Bringing World /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu.LV_MainMenu up for play (max tick rate 0) at 2026.12.08-11.34.28
+[2026.12.08-19.34.28:842][511]LogWorld: Bringing up level for play took: 0.000291
+[2026.12.08-19.34.28:844][511]LogOnline: OSS: Created online subsystem instance for: :Context_36
+[2026.12.08-19.34.28:844][511]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.08-19.34.28:845][511]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.08-19.34.28:845][511]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.08-19.34.28:845][511]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.08-19.34.28:845][511]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.34.28:845][511]PIE: Server logged in
+[2026.12.08-19.34.28:848][511]PIE: Play in editor total start time 0.067 seconds.
+[2026.12.08-19.34.28:856][512]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.34.29:718][615]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/_Abbys_Work/Levels/TutorialMap"
+[2026.12.08-19.34.29:718][615]LogNet: Browse: /Game/_Abbys_Work/Levels/TutorialMap
+[2026.12.08-19.34.29:718][615]LogLoad: LoadMap: /Game/_Abbys_Work/Levels/TutorialMap
+[2026.12.08-19.34.29:718][615]LogWorld: BeginTearingDown for /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu
+[2026.12.08-19.34.29:719][615]LogWorld: UWorld::CleanupWorld for LV_MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.34.29:719][615]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.34.29:769][615]LogAudio: Display: Audio Device unregistered from world 'LV_MainMenu'.
+[2026.12.08-19.34.29:771][615]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2026.12.08-19.34.29:774][615]LogStreaming: Display: FlushAsyncLoading(633): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.08-19.34.29:895][615]LogAudio: Display: Audio Device (ID: 29) registered with world 'TutorialMap'.
+[2026.12.08-19.34.29:895][615]LogChaosDD: Creating Chaos Debug Draw Scene for world TutorialMap
+[2026.12.08-19.34.29:897][615]LogPlayLevel: PIE: World Init took: (0.001862s)
+[2026.12.08-19.34.29:897][615]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.34.29:903][615]LogWorld: Bringing World /Game/_Abbys_Work/Levels/UEDPIE_0_TutorialMap.TutorialMap up for play (max tick rate 0) at 2026.12.08-11.34.29
+[2026.12.08-19.34.29:903][615]LogWorld: Bringing up level for play took: 0.006092
+[2026.12.08-19.34.29:904][615]LogBlueprintUserMessages: [BP_Bike_C_1] Race Started!
+[2026.12.08-19.34.29:904][615]LogLoad: Took 0.186432 seconds to LoadMap(/Game/_Abbys_Work/Levels/TutorialMap)
+[2026.12.08-19.34.29:904][615]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/_Abbys_Work/Levels/TutorialMap
+[2026.12.08-19.34.29:904][615]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.34.29:904][615]LogBlueprintUserMessages: [BP_Bike_C_1] 0
+[2026.12.08-19.34.29:930][616]LogBlueprintUserMessages: [BP_RaceManager_C_1] 0
+[2026.12.08-19.34.29:930][616]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.08-19.34.29:930][616]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.08-19.34.29:930][616]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.34.30:904][731]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.34.30:928][734]LogBlueprintUserMessages: [BP_RaceManager_C_1] GO!
+[2026.12.08-19.34.30:929][734]LogBlueprintUserMessages: [BP_Bike_C_1] Race Started!
+[2026.12.08-19.34.30:929][734]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'LevelMusic'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.34.42:280][ 70]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.34.42:280][ 70]LogBlueprintUserMessages: [BP_Bike_C_1] 0
+[2026.12.08-19.34.46:669][593]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.34.46:669][593]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.34.46:669][593]LogBlueprintUserMessages: [BP_Bike_C_1] Left Spin
+[2026.12.08-19.34.46:669][593]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.34.46:669][593]LogBlueprintUserMessages: [BP_Bike_C_1] 750
+[2026.12.08-19.34.52:633][286]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.34.52:633][286]LogBlueprintUserMessages: [BP_Bike_C_1] X2 Right Spin
+[2026.12.08-19.34.52:633][286]LogBlueprintUserMessages: [BP_Bike_C_1] 1125
+[2026.12.08-19.35.02:147][421]LogBlueprintUserMessages: [BP_Bike_C_1] Race Ended!
+[2026.12.08-19.35.05:162][777]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/_Tophers_Work/_Levels/LV_MainMenu"
+[2026.12.08-19.35.05:162][777]LogNet: Browse: /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.35.05:162][777]LogLoad: LoadMap: /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.35.05:162][777]LogWorld: BeginTearingDown for /Game/_Abbys_Work/Levels/UEDPIE_0_TutorialMap
+[2026.12.08-19.35.05:164][777]LogWorld: UWorld::CleanupWorld for TutorialMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.35.05:164][777]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.35.05:236][777]LogAudio: Display: Audio Device unregistered from world 'TutorialMap'.
+[2026.12.08-19.35.05:240][777]LogUObjectHash: Compacting FUObjectHashTables data took   1.43ms
+[2026.12.08-19.35.05:243][777]LogPlayLevel: Creating play world package: /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu
+[2026.12.08-19.35.05:244][777]LogPlayLevel: PIE: StaticDuplicateObject took: (0.000772s)
+[2026.12.08-19.35.05:244][777]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_Tophers_Work/_Levels/LV_MainMenu.LV_MainMenu to /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu.LV_MainMenu (0.000823s)
+[2026.12.08-19.35.05:244][777]LogAudio: Display: Audio Device (ID: 29) registered with world 'LV_MainMenu'.
+[2026.12.08-19.35.05:244][777]LogChaosDD: Creating Chaos Debug Draw Scene for world LV_MainMenu
+[2026.12.08-19.35.05:246][777]LogPlayLevel: PIE: World Init took: (0.001613s)
+[2026.12.08-19.35.05:246][777]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.35.05:246][777]LogWorld: Bringing World /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu.LV_MainMenu up for play (max tick rate 0) at 2026.12.08-11.35.05
+[2026.12.08-19.35.05:246][777]LogWorld: Bringing up level for play took: 0.000261
+[2026.12.08-19.35.05:246][777]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.08-19.35.05:247][777]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.08-19.35.05:247][777]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.08-19.35.05:247][777]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.08-19.35.05:247][777]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.35.05:247][777]LogLoad: Took 0.084526 seconds to LoadMap(/Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu)
+[2026.12.08-19.35.05:247][777]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu
+[2026.12.08-19.35.05:250][777]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.35.06:937][979]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/_Tophers_Work/_Levels/LV_LevelSelect"
+[2026.12.08-19.35.06:937][979]LogNet: Browse: /Game/_Tophers_Work/_Levels/LV_LevelSelect
+[2026.12.08-19.35.06:937][979]LogLoad: LoadMap: /Game/_Tophers_Work/_Levels/LV_LevelSelect
+[2026.12.08-19.35.06:937][979]LogWorld: BeginTearingDown for /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu
+[2026.12.08-19.35.06:938][979]LogWorld: UWorld::CleanupWorld for LV_MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.35.06:938][979]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.35.06:998][979]LogAudio: Display: Audio Device unregistered from world 'LV_MainMenu'.
+[2026.12.08-19.35.07:001][979]LogUObjectHash: Compacting FUObjectHashTables data took   1.43ms
+[2026.12.08-19.35.07:005][979]LogStreaming: Display: FlushAsyncLoading(634): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.08-19.35.07:006][979]LogAudio: Display: Audio Device (ID: 29) registered with world 'LV_LevelSelect'.
+[2026.12.08-19.35.07:006][979]LogChaosDD: Creating Chaos Debug Draw Scene for world LV_LevelSelect
+[2026.12.08-19.35.07:008][979]LogPlayLevel: PIE: World Init took: (0.001585s)
+[2026.12.08-19.35.07:008][979]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.35.07:008][979]LogWorld: Bringing World /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_LevelSelect.LV_LevelSelect up for play (max tick rate 0) at 2026.12.08-11.35.07
+[2026.12.08-19.35.07:008][979]LogWorld: Bringing up level for play took: 0.000471
+[2026.12.08-19.35.07:008][979]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.08-19.35.07:009][979]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.08-19.35.07:009][979]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.35.07:009][979]LogLoad: Took 0.072552 seconds to LoadMap(/Game/_Tophers_Work/_Levels/LV_LevelSelect)
+[2026.12.08-19.35.07:009][979]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/_Tophers_Work/_Levels/LV_LevelSelect
+[2026.12.08-19.35.07:012][979]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.35.08:753][188]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/Levels/_Lvl1"
+[2026.12.08-19.35.08:753][188]LogNet: Browse: /Game/Levels/_Lvl1
+[2026.12.08-19.35.08:753][188]LogLoad: LoadMap: /Game/Levels/_Lvl1
+[2026.12.08-19.35.08:753][188]LogWorld: BeginTearingDown for /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_LevelSelect
+[2026.12.08-19.35.08:754][188]LogWorld: UWorld::CleanupWorld for LV_LevelSelect, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.35.08:754][188]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.35.08:810][188]LogAudio: Display: Audio Device unregistered from world 'LV_LevelSelect'.
+[2026.12.08-19.35.08:812][188]LogUObjectHash: Compacting FUObjectHashTables data took   1.40ms
+[2026.12.08-19.35.08:815][188]LogStreaming: Display: FlushAsyncLoading(635): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.08-19.35.08:852][188]LogAudio: Display: Audio Device (ID: 29) registered with world '_Lvl1'.
+[2026.12.08-19.35.08:852][188]LogChaosDD: Creating Chaos Debug Draw Scene for world _Lvl1
+[2026.12.08-19.35.08:854][188]LogPlayLevel: PIE: World Init took: (0.001806s)
+[2026.12.08-19.35.08:854][188]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.35.08:871][188]LogWorld: Bringing World /Game/Levels/UEDPIE_0__Lvl1._Lvl1 up for play (max tick rate 0) at 2026.12.08-11.35.08
+[2026.12.08-19.35.08:871][188]LogWorld: Bringing up level for play took: 0.013973
+[2026.12.08-19.35.08:874][188]LogLoad: Took 0.120886 seconds to LoadMap(/Game/Levels/_Lvl1)
+[2026.12.08-19.35.08:874][188]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/Levels/_Lvl1
+[2026.12.08-19.35.08:898][189]LogBlueprintUserMessages: [BP_RaceManager_C_1] 3
+[2026.12.08-19.35.08:898][189]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.08-19.35.08:898][189]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.08-19.35.08:907][189]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.35.09:890][303]LogBlueprintUserMessages: [BP_RaceManager_C_1] 2
+[2026.12.08-19.35.10:890][422]LogBlueprintUserMessages: [BP_RaceManager_C_1] 1
+[2026.12.08-19.35.11:899][542]LogBlueprintUserMessages: [BP_RaceManager_C_1] GO!
+[2026.12.08-19.35.11:899][542]LogBlueprintUserMessages: [BP_Bike_C_1] Race Started!
+[2026.12.08-19.35.11:899][542]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.11:899][542]LogBlueprintUserMessages: [BP_Bike_C_1] 0
+[2026.12.08-19.35.11:900][542]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'LevelMusic'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.12:101][566]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.17:421][203]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.17:422][203]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.35.17:422][203]LogBlueprintUserMessages: [BP_Bike_C_1] Left Spin
+[2026.12.08-19.35.17:422][203]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.35.17:422][203]LogBlueprintUserMessages: [BP_Bike_C_1] Left Spin
+[2026.12.08-19.35.17:422][203]LogBlueprintUserMessages: [BP_Bike_C_1] 1000
+[2026.12.08-19.35.18:857][366]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.18:857][366]LogBlueprintUserMessages: [BP_Bike_C_1] 1000
+[2026.12.08-19.35.19:028][385]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.19:821][475]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.20:168][514]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.20:168][514]LogBlueprintUserMessages: [BP_Bike_C_1] 1000
+[2026.12.08-19.35.20:267][525]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.20:748][579]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.20:748][579]LogBlueprintUserMessages: [BP_Bike_C_1] 1000
+[2026.12.08-19.35.28:225][470]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.38:065][632]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.38:065][632]LogBlueprintUserMessages: [BP_Bike_C_1] 1000
+[2026.12.08-19.35.38:248][654]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.39:952][857]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.39:952][857]LogBlueprintUserMessages: [BP_Bike_C_1] 1000
+[2026.12.08-19.35.42:420][147]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.42:420][147]LogBlueprintUserMessages: [BP_Bike_C_1] MinorFail
+[2026.12.08-19.35.42:420][147]LogBlueprintUserMessages: [BP_Bike_C_1] Starting wobble
+[2026.12.08-19.35.42:420][147]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.35.42:420][147]LogBlueprintUserMessages: [BP_Bike_C_1] Left Spin
+[2026.12.08-19.35.42:420][147]LogBlueprintUserMessages: [BP_Bike_C_1] 1500
+[2026.12.08-19.35.42:563][164]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.44:578][404]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.44:578][404]LogBlueprintUserMessages: [BP_Bike_C_1] 1500
+[2026.12.08-19.35.44:729][422]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.46:823][673]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.46:823][673]LogBlueprintUserMessages: [BP_Bike_C_1] 1500
+[2026.12.08-19.35.46:982][692]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.50:254][ 69]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.50:254][ 69]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.35.50:254][ 69]LogBlueprintUserMessages: [BP_Bike_C_1] 1750
+[2026.12.08-19.35.53:076][402]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.53:077][402]LogBlueprintUserMessages: [BP_Bike_C_1] 1750
+[2026.12.08-19.35.53:278][426]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.54:173][532]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.35.54:592][582]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.35.54:592][582]LogBlueprintUserMessages: [BP_Bike_C_1] 1750
+[2026.12.08-19.36.15:215][ 11]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4773.110840
+[2026.12.08-19.36.15:349][ 27]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.08-19.36.15:349][ 27]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4773.236328, Update Interval: 352.329468
+[2026.12.08-19.36.15:864][ 89]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.36.15:864][ 89]LogBlueprintUserMessages: [BP_Bike_C_1] 1750
+[2026.12.08-19.36.17:460][275]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.36.27:690][480]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.36.27:690][480]LogBlueprintUserMessages: [BP_Bike_C_1] MinorFail
+[2026.12.08-19.36.27:690][480]LogBlueprintUserMessages: [BP_Bike_C_1] Starting wobble
+[2026.12.08-19.36.27:690][480]LogBlueprintUserMessages: [BP_Bike_C_1] X2 Right Spin
+[2026.12.08-19.36.27:690][480]LogBlueprintUserMessages: [BP_Bike_C_1] 2125
+[2026.12.08-19.36.28:048][522]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.36.32:554][ 58]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.36.32:554][ 58]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.36.32:554][ 58]LogBlueprintUserMessages: [BP_Bike_C_1] Left Spin
+[2026.12.08-19.36.32:554][ 58]LogBlueprintUserMessages: [BP_Bike_C_1] Frontflip
+[2026.12.08-19.36.32:554][ 58]LogBlueprintUserMessages: [BP_Bike_C_1] 3125
+[2026.12.08-19.36.39:826][910]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.36.39:826][910]LogBlueprintUserMessages: [BP_Bike_C_1] Right Spin
+[2026.12.08-19.36.39:826][910]LogBlueprintUserMessages: [BP_Bike_C_1] Left Spin
+[2026.12.08-19.36.39:826][910]LogBlueprintUserMessages: [BP_Bike_C_1] 3625
+[2026.12.08-19.36.47:570][831]LogBlueprintUserMessages: [BP_Bike_C_1] Race Ended!
+[2026.12.08-19.36.47:571][831]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:56:61
+[2026.12.08-19.36.47:571][831]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.36.59:848][284]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/_Tophers_Work/_Levels/LV_MainMenu"
+[2026.12.08-19.36.59:848][284]LogNet: Browse: /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.36.59:848][284]LogLoad: LoadMap: /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.36.59:848][284]LogWorld: BeginTearingDown for /Game/Levels/UEDPIE_0__Lvl1
+[2026.12.08-19.36.59:849][284]LogWorld: UWorld::CleanupWorld for _Lvl1, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.36.59:851][284]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.36.59:926][284]LogAudio: Display: Audio Device unregistered from world '_Lvl1'.
+[2026.12.08-19.36.59:931][284]LogUObjectHash: Compacting FUObjectHashTables data took   1.54ms
+[2026.12.08-19.36.59:935][284]LogPlayLevel: Creating play world package: /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu
+[2026.12.08-19.36.59:935][284]LogPlayLevel: PIE: StaticDuplicateObject took: (0.000824s)
+[2026.12.08-19.36.59:935][284]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_Tophers_Work/_Levels/LV_MainMenu.LV_MainMenu to /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu.LV_MainMenu (0.000875s)
+[2026.12.08-19.36.59:935][284]LogAudio: Display: Audio Device (ID: 29) registered with world 'LV_MainMenu'.
+[2026.12.08-19.36.59:935][284]LogChaosDD: Creating Chaos Debug Draw Scene for world LV_MainMenu
+[2026.12.08-19.36.59:937][284]LogPlayLevel: PIE: World Init took: (0.001806s)
+[2026.12.08-19.36.59:937][284]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.36.59:938][284]LogWorld: Bringing World /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu.LV_MainMenu up for play (max tick rate 0) at 2026.12.08-11.36.59
+[2026.12.08-19.36.59:938][284]LogWorld: Bringing up level for play took: 0.000264
+[2026.12.08-19.36.59:938][284]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.08-19.36.59:939][284]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.08-19.36.59:939][284]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.08-19.36.59:939][284]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.08-19.36.59:939][284]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.36.59:939][284]LogLoad: Took 0.091539 seconds to LoadMap(/Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu)
+[2026.12.08-19.36.59:939][284]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu
+[2026.12.08-19.36.59:941][284]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.37.01:085][421]Cmd: quit
+[2026.12.08-19.37.01:086][421]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.37.01:122][421]LogWorld: BeginTearingDown for /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu
+[2026.12.08-19.37.01:122][421]LogWorld: UWorld::CleanupWorld for LV_MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.37.01:122][421]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.37.01:123][421]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.08-19.37.01:129][421]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.37.01:158][421]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.37.01:158][421]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 29
+[2026.12.08-19.37.01:159][421]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=29, StreamState=4
+[2026.12.08-19.37.01:163][421]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.08-19.37.01:169][421]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2026.12.08-19.37.01:200][422]LogPlayLevel: Display: Destroying online subsystem :Context_36
+[2026.12.08-19.37.07:616][120]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.08-19.37.07:642][120]LogFileHelpers: Saving Package: /Game/_Abbys_Work/Blueprints/BP_RaceManager
+[2026.12.08-19.37.07:642][120]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/_Abbys_Work/Blueprints/BP_RaceManager] ([2] browsable assets)...
+[2026.12.08-19.37.07:642][120]OBJ SavePackage: Finished generating thumbnails for package [/Game/_Abbys_Work/Blueprints/BP_RaceManager]
+[2026.12.08-19.37.07:666][120]LogSavePackage: Moving output files for package: /Game/_Abbys_Work/Blueprints/BP_RaceManager
+[2026.12.08-19.37.07:667][120]LogSavePackage: Moving '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/BP_RaceManagerFBF85E0F4F8F2CD6517444B82DA676CA.tmp' to '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Content/_Abbys_Work/Blueprints/BP_RaceManager.uasset'
+[2026.12.08-19.37.07:675][120]LogFileHelpers: InternalPromptForCheckoutAndSave took 58.626 ms (total: 3.51 sec)
+[2026.12.08-19.37.07:704][120]LogContentValidation: Enabled validators:
+[2026.12.08-19.37.07:704][120]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.08-19.37.07:704][120]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.08-19.37.07:704][120]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.08-19.37.07:704][120]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.08-19.37.07:704][120]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.08-19.37.07:704][120]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.08-19.37.07:705][120]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.08-19.37.07:705][120]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.08-19.37.07:705][120]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.08-19.37.07:705][120]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.08-19.37.07:705][120]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.08-19.37.07:705][120]AssetCheck: /Game/_Abbys_Work/Blueprints/BP_RaceManager Validating asset
+[2026.12.08-19.37.07:705][120]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.08-19.37.07:705][120]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.08-19.37.07:705][120]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.08-19.37.07:705][120]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.08-19.37.07:705][120]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.08-19.37.07:705][120]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.08-19.37.07:705][120]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.08-19.37.07:705][120]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.08-19.37.07:705][120]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.08-19.37.07:705][120]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.08-19.37.35:979][396]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/_Abbys_Work/Blueprints/BP_Bike.BP_Bike
+[2026.12.08-19.39.23:952][147]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2026.12.08-19.39.23:956][147]LogStreaming: Display: FlushAsyncLoading(640): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.08-19.39.24:019][147]LogChaosDD: Creating Chaos Debug Draw Scene for world MovementTestMap
+[2026.12.08-19.39.24:025][147]LogAssetEditorSubsystem: Opening Asset editor for World /Game/_Abbys_Work/Levels/MovementTestMap.MovementTestMap
+[2026.12.08-19.39.24:025][147]Cmd: MAP LOAD FILE="../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Content/_Abbys_Work/Levels/MovementTestMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.12.08-19.39.24:071][147]LogWorld: UWorld::CleanupWorld for LV_MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.39.24:072][147]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.39.24:103][147]LogAudio: Display: Audio Device unregistered from world 'LV_MainMenu'.
+[2026.12.08-19.39.24:105][147]LogUObjectHash: Compacting FUObjectHashTables data took   1.47ms
+[2026.12.08-19.39.24:109][147]LogWorld: UWorld::CleanupWorld for MovementTestMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.39.24:109][147]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.39.24:145][147]LogUObjectHash: Compacting FUObjectHashTables data took   1.40ms
+[2026.12.08-19.39.24:177][147]LogUObjectHash: Compacting FUObjectHashTables data took   1.13ms
+[2026.12.08-19.39.24:239][147]LogAudio: Display: Audio Device (ID: 1) registered with world 'MovementTestMap'.
+[2026.12.08-19.39.24:239][147]LogChaosDD: Creating Chaos Debug Draw Scene for world MovementTestMap
+[2026.12.08-19.39.24:261][147]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.12.08-19.39.24:295][147]LogUObjectHash: Compacting FUObjectHashTables data took   1.14ms
+[2026.12.08-19.39.24:306][147]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.12.08-19.39.24:306][147]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.063ms to complete.
+[2026.12.08-19.39.24:376][149]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.39.25:807][311]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.08-19.39.25:815][311]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.08-19.39.25:816][311]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.08-19.39.25:816][311]LogPlayLevel: Creating play world package: /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap
+[2026.12.08-19.39.25:821][311]LogPlayLevel: PIE: StaticDuplicateObject took: (0.005966s)
+[2026.12.08-19.39.25:821][311]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_Abbys_Work/Levels/MovementTestMap.MovementTestMap to /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap.MovementTestMap (0.006005s)
+[2026.12.08-19.39.25:854][311]LogUObjectHash: Compacting FUObjectHashTables data took   1.52ms
+[2026.12.08-19.39.25:857][311]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV2Scores.sav' error.
+[2026.12.08-19.39.25:857][311]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV3Scores.sav' error.
+[2026.12.08-19.39.25:857][311]LogChaosDD: Creating Chaos Debug Draw Scene for world MovementTestMap
+[2026.12.08-19.39.25:858][311]LogPlayLevel: PIE: World Init took: (0.001669s)
+[2026.12.08-19.39.25:858][311]LogAudio: Display: Creating Audio Device:                 Id: 30, Scope: Unique, Realtime: True
+[2026.12.08-19.39.25:859][311]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.08-19.39.25:859][311]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.08-19.39.25:859][311]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.08-19.39.25:859][311]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.08-19.39.25:859][311]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.08-19.39.25:859][311]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.08-19.39.25:859][311]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.08-19.39.25:859][311]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.08-19.39.25:859][311]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.08-19.39.25:859][311]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.08-19.39.25:859][311]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.08-19.39.25:859][311]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.08-19.39.25:859][311]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.08-19.39.25:863][311]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.39.25:864][311]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.39.25:866][311]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.39.25:869][311]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.08-19.39.25:870][311]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.08-19.39.25:870][311]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.08-19.39.25:870][311]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.08-19.39.25:873][311]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.08-19.39.25:873][311]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.08-19.39.25:873][311]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.08-19.39.25:873][311]LogAudioMixer: Display: Using Audio Hardware Device ASUS VG34V (NVIDIA High Definition Audio)
+[2026.12.08-19.39.25:873][311]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.08-19.39.25:874][311]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.08-19.39.25:874][311]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.08-19.39.25:874][311]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=30
+[2026.12.08-19.39.25:876][311]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=30
+[2026.12.08-19.39.25:877][311]LogInit: FAudioDevice initialized with ID 30.
+[2026.12.08-19.39.25:877][311]LogAudio: Display: Audio Device (ID: 30) registered with world 'MovementTestMap'.
+[2026.12.08-19.39.25:877][311]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 30
+[2026.12.08-19.39.25:878][311]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.39.25:882][311]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.39.25:883][311]LogWorld: Bringing World /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap.MovementTestMap up for play (max tick rate 0) at 2026.12.08-11.39.25
+[2026.12.08-19.39.25:883][311]LogWorld: Bringing up level for play took: 0.001580
+[2026.12.08-19.39.25:885][311]LogOnline: OSS: Created online subsystem instance for: :Context_38
+[2026.12.08-19.39.25:885][311]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.08-19.39.25:887][311]PIE: Server logged in
+[2026.12.08-19.39.25:889][311]PIE: Play in editor total start time 0.074 seconds.
+[2026.12.08-19.39.25:903][312]LogBlueprintUserMessages: [BP_RaceManager_C_1] 3
+[2026.12.08-19.39.25:903][312]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CapturePermanently
+[2026.12.08-19.39.25:919][312]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.39.26:903][425]LogBlueprintUserMessages: [BP_RaceManager_C_1] 2
+[2026.12.08-19.39.27:968][513]LogBlueprintUserMessages: [BP_RaceManager_C_1] 1
+[2026.12.08-19.39.28:969][516]LogBlueprintUserMessages: [BP_RaceManager_C_1] GO!
+[2026.12.08-19.39.28:969][516]LogBlueprintUserMessages: [BP_Bike_C_1] Race Started!
+[2026.12.08-19.39.28:969][516]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.39.28:969][516]LogBlueprintUserMessages: [BP_Bike_C_1] 0
+[2026.12.08-19.39.28:970][516]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'LevelMusic'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.39.45:263][367]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.39.47:317][609]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.39.50:353][966]LogBlueprintUserMessages: [BP_Bike_C_1] Race Ended!
+[2026.12.08-19.39.50:354][966]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:56:61
+[2026.12.08-19.39.50:354][966]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:07:62
+[2026.12.08-19.39.50:354][966]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.39.54:093][412]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/_Tophers_Work/_Levels/LV_MainMenu"
+[2026.12.08-19.39.54:093][412]LogNet: Browse: /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.39.54:093][412]LogLoad: LoadMap: /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.39.54:093][412]LogWorld: BeginTearingDown for /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap
+[2026.12.08-19.39.54:094][412]LogWorld: UWorld::CleanupWorld for MovementTestMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.39.54:095][412]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.39.54:166][412]LogAudio: Display: Audio Device unregistered from world 'MovementTestMap'.
+[2026.12.08-19.39.54:169][412]LogUObjectHash: Compacting FUObjectHashTables data took   1.50ms
+[2026.12.08-19.39.54:173][412]LogStreaming: Display: FlushAsyncLoading(642): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.08-19.39.54:175][412]LogAudio: Display: Audio Device (ID: 30) registered with world 'LV_MainMenu'.
+[2026.12.08-19.39.54:175][412]LogChaosDD: Creating Chaos Debug Draw Scene for world LV_MainMenu
+[2026.12.08-19.39.54:176][412]LogPlayLevel: PIE: World Init took: (0.001643s)
+[2026.12.08-19.39.54:176][412]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.39.54:177][412]LogWorld: Bringing World /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu.LV_MainMenu up for play (max tick rate 0) at 2026.12.08-11.39.54
+[2026.12.08-19.39.54:177][412]LogWorld: Bringing up level for play took: 0.000484
+[2026.12.08-19.39.54:177][412]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.08-19.39.54:178][412]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.08-19.39.54:178][412]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.08-19.39.54:178][412]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.08-19.39.54:178][412]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.39.54:178][412]LogLoad: Took 0.085367 seconds to LoadMap(/Game/_Tophers_Work/_Levels/LV_MainMenu)
+[2026.12.08-19.39.54:178][412]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.39.54:180][412]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.39.55:634][581]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.39.55:634][581]LogWorld: BeginTearingDown for /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu
+[2026.12.08-19.39.55:634][581]LogWorld: UWorld::CleanupWorld for LV_MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.39.55:634][581]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.39.55:635][581]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.08-19.39.55:641][581]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.39.55:669][581]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.39.55:669][581]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 30
+[2026.12.08-19.39.55:670][581]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=30, StreamState=4
+[2026.12.08-19.39.55:675][581]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.08-19.39.55:681][581]LogUObjectHash: Compacting FUObjectHashTables data took   1.46ms
+[2026.12.08-19.39.55:718][582]LogPlayLevel: Display: Destroying online subsystem :Context_38
+[2026.12.08-19.39.56:487][669]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.08-19.39.56:497][669]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.08-19.39.56:497][669]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.08-19.39.56:497][669]LogPlayLevel: Creating play world package: /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap
+[2026.12.08-19.39.56:503][669]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006272s)
+[2026.12.08-19.39.56:503][669]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_Abbys_Work/Levels/MovementTestMap.MovementTestMap to /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap.MovementTestMap (0.006311s)
+[2026.12.08-19.39.56:534][669]LogUObjectHash: Compacting FUObjectHashTables data took   1.24ms
+[2026.12.08-19.39.56:537][669]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV2Scores.sav' error.
+[2026.12.08-19.39.56:537][669]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV3Scores.sav' error.
+[2026.12.08-19.39.56:537][669]LogChaosDD: Creating Chaos Debug Draw Scene for world MovementTestMap
+[2026.12.08-19.39.56:539][669]LogPlayLevel: PIE: World Init took: (0.001779s)
+[2026.12.08-19.39.56:539][669]LogAudio: Display: Creating Audio Device:                 Id: 31, Scope: Unique, Realtime: True
+[2026.12.08-19.39.56:539][669]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.08-19.39.56:539][669]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.08-19.39.56:539][669]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.08-19.39.56:539][669]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.08-19.39.56:539][669]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.08-19.39.56:539][669]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.08-19.39.56:539][669]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.08-19.39.56:539][669]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.08-19.39.56:539][669]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.08-19.39.56:539][669]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.08-19.39.56:539][669]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.08-19.39.56:539][669]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.08-19.39.56:539][669]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.08-19.39.56:543][669]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.39.56:544][669]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.39.56:545][669]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.39.56:550][669]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.08-19.39.56:550][669]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.08-19.39.56:550][669]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.08-19.39.56:551][669]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.08-19.39.56:554][669]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.08-19.39.56:554][669]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.08-19.39.56:554][669]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.08-19.39.56:554][669]LogAudioMixer: Display: Using Audio Hardware Device ASUS VG34V (NVIDIA High Definition Audio)
+[2026.12.08-19.39.56:554][669]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.08-19.39.56:554][669]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.08-19.39.56:554][669]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.08-19.39.56:555][669]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=31
+[2026.12.08-19.39.56:556][669]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=31
+[2026.12.08-19.39.56:557][669]LogInit: FAudioDevice initialized with ID 31.
+[2026.12.08-19.39.56:557][669]LogAudio: Display: Audio Device (ID: 31) registered with world 'MovementTestMap'.
+[2026.12.08-19.39.56:557][669]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 31
+[2026.12.08-19.39.56:558][669]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.39.56:561][669]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.39.56:564][669]LogWorld: Bringing World /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap.MovementTestMap up for play (max tick rate 0) at 2026.12.08-11.39.56
+[2026.12.08-19.39.56:564][669]LogWorld: Bringing up level for play took: 0.001655
+[2026.12.08-19.39.56:566][669]LogOnline: OSS: Created online subsystem instance for: :Context_39
+[2026.12.08-19.39.56:567][669]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.08-19.39.56:568][669]PIE: Server logged in
+[2026.12.08-19.39.56:571][669]PIE: Play in editor total start time 0.074 seconds.
+[2026.12.08-19.39.56:584][670]LogBlueprintUserMessages: [BP_RaceManager_C_1] 3
+[2026.12.08-19.39.56:584][670]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CapturePermanently
+[2026.12.08-19.39.56:602][670]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.39.57:583][781]LogBlueprintUserMessages: [BP_RaceManager_C_1] 2
+[2026.12.08-19.39.58:590][900]LogBlueprintUserMessages: [BP_RaceManager_C_1] 1
+[2026.12.08-19.39.59:598][ 19]LogBlueprintUserMessages: [BP_RaceManager_C_1] GO!
+[2026.12.08-19.39.59:598][ 19]LogBlueprintUserMessages: [BP_Bike_C_1] Race Started!
+[2026.12.08-19.39.59:598][ 19]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.39.59:598][ 19]LogBlueprintUserMessages: [BP_Bike_C_1] 0
+[2026.12.08-19.39.59:599][ 19]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'LevelMusic'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.39.59:768][ 39]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.40.05:610][731]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.40.06:966][893]LogBlueprintUserMessages: [BP_Bike_C_1] Race Ended!
+[2026.12.08-19.40.06:967][893]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:56:61
+[2026.12.08-19.40.06:967][893]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:07:62
+[2026.12.08-19.40.06:967][893]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:04:43
+[2026.12.08-19.40.06:967][893]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.40.11:865][447]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.40.11:865][447]LogWorld: BeginTearingDown for /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap
+[2026.12.08-19.40.11:865][447]LogWorld: UWorld::CleanupWorld for MovementTestMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.40.11:865][447]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.40.11:867][447]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.08-19.40.11:873][447]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.40.11:904][447]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.40.11:904][447]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 31
+[2026.12.08-19.40.11:904][447]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=31, StreamState=4
+[2026.12.08-19.40.11:910][447]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.08-19.40.11:914][447]LogUObjectHash: Compacting FUObjectHashTables data took   1.50ms
+[2026.12.08-19.40.11:953][448]LogPlayLevel: Display: Destroying online subsystem :Context_39
+[2026.12.08-19.40.16:287][728]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.08-19.40.16:295][728]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.08-19.40.16:295][728]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.08-19.40.16:295][728]LogPlayLevel: Creating play world package: /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap
+[2026.12.08-19.40.16:301][728]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006152s)
+[2026.12.08-19.40.16:301][728]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_Abbys_Work/Levels/MovementTestMap.MovementTestMap to /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap.MovementTestMap (0.006194s)
+[2026.12.08-19.40.16:333][728]LogUObjectHash: Compacting FUObjectHashTables data took   1.19ms
+[2026.12.08-19.40.16:336][728]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV2Scores.sav' error.
+[2026.12.08-19.40.16:337][728]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV3Scores.sav' error.
+[2026.12.08-19.40.16:337][728]LogChaosDD: Creating Chaos Debug Draw Scene for world MovementTestMap
+[2026.12.08-19.40.16:338][728]LogPlayLevel: PIE: World Init took: (0.001746s)
+[2026.12.08-19.40.16:338][728]LogAudio: Display: Creating Audio Device:                 Id: 32, Scope: Unique, Realtime: True
+[2026.12.08-19.40.16:338][728]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.08-19.40.16:338][728]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.08-19.40.16:338][728]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.08-19.40.16:338][728]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.08-19.40.16:338][728]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.08-19.40.16:338][728]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.08-19.40.16:338][728]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.08-19.40.16:338][728]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.08-19.40.16:338][728]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.08-19.40.16:338][728]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.08-19.40.16:338][728]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.08-19.40.16:338][728]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.08-19.40.16:339][728]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.08-19.40.16:342][728]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.40.16:343][728]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.40.16:344][728]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.40.16:348][728]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.08-19.40.16:348][728]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.08-19.40.16:348][728]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.08-19.40.16:349][728]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.08-19.40.16:352][728]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.08-19.40.16:352][728]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.08-19.40.16:352][728]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.08-19.40.16:352][728]LogAudioMixer: Display: Using Audio Hardware Device ASUS VG34V (NVIDIA High Definition Audio)
+[2026.12.08-19.40.16:352][728]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.08-19.40.16:352][728]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.08-19.40.16:353][728]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.08-19.40.16:353][728]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=32
+[2026.12.08-19.40.16:354][728]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=32
+[2026.12.08-19.40.16:356][728]LogInit: FAudioDevice initialized with ID 32.
+[2026.12.08-19.40.16:356][728]LogAudio: Display: Audio Device (ID: 32) registered with world 'MovementTestMap'.
+[2026.12.08-19.40.16:356][728]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 32
+[2026.12.08-19.40.16:356][728]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.40.16:360][728]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.40.16:361][728]LogWorld: Bringing World /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap.MovementTestMap up for play (max tick rate 0) at 2026.12.08-11.40.16
+[2026.12.08-19.40.16:361][728]LogWorld: Bringing up level for play took: 0.001510
+[2026.12.08-19.40.16:363][728]LogOnline: OSS: Created online subsystem instance for: :Context_40
+[2026.12.08-19.40.16:363][728]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.08-19.40.16:364][728]PIE: Server logged in
+[2026.12.08-19.40.16:367][728]PIE: Play in editor total start time 0.072 seconds.
+[2026.12.08-19.40.16:396][729]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.40.16:403][730]LogBlueprintUserMessages: [BP_RaceManager_C_1] 3
+[2026.12.08-19.40.16:403][730]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CapturePermanently
+[2026.12.08-19.40.17:408][847]LogBlueprintUserMessages: [BP_RaceManager_C_1] 2
+[2026.12.08-19.40.17:465][854]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.08-19.40.18:594][910]LogBlueprintUserMessages: [BP_RaceManager_C_1] 1
+[2026.12.08-19.40.19:595][913]LogBlueprintUserMessages: [BP_RaceManager_C_1] GO!
+[2026.12.08-19.40.19:595][913]LogBlueprintUserMessages: [BP_Bike_C_1] Race Started!
+[2026.12.08-19.40.19:595][913]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.40.19:595][913]LogBlueprintUserMessages: [BP_Bike_C_1] 0
+[2026.12.08-19.40.19:596][913]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'LevelMusic'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.40.23:121][ 21]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.40.24:702][209]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.40.29:361][757]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.40.31:283][975]LogBlueprintUserMessages: [BP_Bike_C_1] Race Ended!
+[2026.12.08-19.40.31:284][975]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:56:61
+[2026.12.08-19.40.31:284][975]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:07:62
+[2026.12.08-19.40.31:284][975]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:05:48
+[2026.12.08-19.40.31:284][975]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:04:43
+[2026.12.08-19.40.31:284][975]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.40.34:224][314]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.40.34:225][314]LogWorld: BeginTearingDown for /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap
+[2026.12.08-19.40.34:225][314]LogWorld: UWorld::CleanupWorld for MovementTestMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.40.34:225][314]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.40.34:226][314]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.08-19.40.34:232][314]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.40.34:263][314]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.40.34:264][314]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 32
+[2026.12.08-19.40.34:264][314]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=32, StreamState=4
+[2026.12.08-19.40.34:270][314]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.08-19.40.34:274][314]LogUObjectHash: Compacting FUObjectHashTables data took   1.49ms
+[2026.12.08-19.40.34:312][315]LogPlayLevel: Display: Destroying online subsystem :Context_40
+[2026.12.08-19.40.35:578][462]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.08-19.40.35:587][462]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.08-19.40.35:587][462]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.08-19.40.35:587][462]LogPlayLevel: Creating play world package: /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap
+[2026.12.08-19.40.35:593][462]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006226s)
+[2026.12.08-19.40.35:593][462]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_Abbys_Work/Levels/MovementTestMap.MovementTestMap to /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap.MovementTestMap (0.006268s)
+[2026.12.08-19.40.35:624][462]LogUObjectHash: Compacting FUObjectHashTables data took   1.39ms
+[2026.12.08-19.40.35:628][462]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV2Scores.sav' error.
+[2026.12.08-19.40.35:628][462]LogStreaming: Warning: Failed to read file '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/SaveGames/LV3Scores.sav' error.
+[2026.12.08-19.40.35:628][462]LogChaosDD: Creating Chaos Debug Draw Scene for world MovementTestMap
+[2026.12.08-19.40.35:630][462]LogPlayLevel: PIE: World Init took: (0.001714s)
+[2026.12.08-19.40.35:630][462]LogAudio: Display: Creating Audio Device:                 Id: 33, Scope: Unique, Realtime: True
+[2026.12.08-19.40.35:630][462]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.08-19.40.35:630][462]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.08-19.40.35:630][462]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.08-19.40.35:630][462]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.08-19.40.35:630][462]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.08-19.40.35:630][462]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.08-19.40.35:630][462]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.08-19.40.35:630][462]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.08-19.40.35:630][462]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.08-19.40.35:630][462]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.08-19.40.35:630][462]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.08-19.40.35:630][462]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.08-19.40.35:630][462]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.08-19.40.35:634][462]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.40.35:635][462]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.40.35:637][462]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='ASUS VG34V (NVIDIA High Definition Audio)'
+[2026.12.08-19.40.35:640][462]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.08-19.40.35:640][462]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.08-19.40.35:640][462]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.08-19.40.35:641][462]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.08-19.40.35:645][462]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.08-19.40.35:645][462]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.08-19.40.35:645][462]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.08-19.40.35:645][462]LogAudioMixer: Display: Using Audio Hardware Device ASUS VG34V (NVIDIA High Definition Audio)
+[2026.12.08-19.40.35:645][462]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.08-19.40.35:645][462]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.08-19.40.35:645][462]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.08-19.40.35:646][462]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=33
+[2026.12.08-19.40.35:647][462]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=33
+[2026.12.08-19.40.35:648][462]LogInit: FAudioDevice initialized with ID 33.
+[2026.12.08-19.40.35:648][462]LogAudio: Display: Audio Device (ID: 33) registered with world 'MovementTestMap'.
+[2026.12.08-19.40.35:648][462]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 33
+[2026.12.08-19.40.35:649][462]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.40.35:653][462]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.40.35:655][462]LogWorld: Bringing World /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap.MovementTestMap up for play (max tick rate 0) at 2026.12.08-11.40.35
+[2026.12.08-19.40.35:655][462]LogWorld: Bringing up level for play took: 0.001578
+[2026.12.08-19.40.35:657][462]LogOnline: OSS: Created online subsystem instance for: :Context_41
+[2026.12.08-19.40.35:657][462]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.08-19.40.35:658][462]PIE: Server logged in
+[2026.12.08-19.40.35:661][462]PIE: Play in editor total start time 0.074 seconds.
+[2026.12.08-19.40.35:675][463]LogBlueprintUserMessages: [BP_RaceManager_C_1] 3
+[2026.12.08-19.40.35:675][463]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> CapturePermanently
+[2026.12.08-19.40.35:691][463]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.40.36:675][576]LogBlueprintUserMessages: [BP_RaceManager_C_1] 2
+[2026.12.08-19.40.37:678][694]LogBlueprintUserMessages: [BP_RaceManager_C_1] 1
+[2026.12.08-19.40.38:680][811]LogBlueprintUserMessages: [BP_RaceManager_C_1] GO!
+[2026.12.08-19.40.38:680][811]LogBlueprintUserMessages: [BP_Bike_C_1] Race Started!
+[2026.12.08-19.40.38:680][811]LogBlueprintUserMessages: [BP_Bike_C_1] Shaking cam
+[2026.12.08-19.40.38:680][811]LogBlueprintUserMessages: [BP_Bike_C_1] 0
+[2026.12.08-19.40.38:681][811]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'LevelMusic'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.40.38:896][835]LogAudio: Warning: Detected orphaned sound which is not a one-shot 'Biking'. Sounds which are not one-shots need to have audio components or they risk being orphaned.
+[2026.12.08-19.40.42:413][252]LogBlueprintUserMessages: [BP_Bike_C_1] Race Ended!
+[2026.12.08-19.40.42:413][252]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:56:61
+[2026.12.08-19.40.42:413][252]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:07:62
+[2026.12.08-19.40.42:413][252]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:05:48
+[2026.12.08-19.40.42:413][252]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:04:43
+[2026.12.08-19.40.42:413][252]LogBlueprintUserMessages: [BP_RaceManager_C_1] 00:00:02:22
+[2026.12.08-19.40.42:415][252]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.40.44:228][468]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/_Tophers_Work/_Levels/LV_MainMenu"
+[2026.12.08-19.40.44:228][468]LogNet: Browse: /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.40.44:228][468]LogLoad: LoadMap: /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.40.44:228][468]LogWorld: BeginTearingDown for /Game/_Abbys_Work/Levels/UEDPIE_0_MovementTestMap
+[2026.12.08-19.40.44:230][468]LogWorld: UWorld::CleanupWorld for MovementTestMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.40.44:230][468]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.40.44:285][468]LogAudio: Display: Audio Device unregistered from world 'MovementTestMap'.
+[2026.12.08-19.40.44:288][468]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2026.12.08-19.40.44:291][468]LogStreaming: Display: FlushAsyncLoading(643): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.08-19.40.44:292][468]LogAudio: Display: Audio Device (ID: 33) registered with world 'LV_MainMenu'.
+[2026.12.08-19.40.44:292][468]LogChaosDD: Creating Chaos Debug Draw Scene for world LV_MainMenu
+[2026.12.08-19.40.44:294][468]LogPlayLevel: PIE: World Init took: (0.001545s)
+[2026.12.08-19.40.44:294][468]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.08-19.40.44:295][468]LogWorld: Bringing World /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu.LV_MainMenu up for play (max tick rate 0) at 2026.12.08-11.40.44
+[2026.12.08-19.40.44:295][468]LogWorld: Bringing up level for play took: 0.000471
+[2026.12.08-19.40.44:295][468]LogGameMode: FindPlayerStart: PATHS NOT DEFINED or NO PLAYERSTART with positive rating
+[2026.12.08-19.40.44:296][468]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.08-19.40.44:296][468]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.08-19.40.44:296][468]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.08-19.40.44:296][468]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.08-19.40.44:296][468]LogLoad: Took 0.067668 seconds to LoadMap(/Game/_Tophers_Work/_Levels/LV_MainMenu)
+[2026.12.08-19.40.44:296][468]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/_Tophers_Work/_Levels/LV_MainMenu
+[2026.12.08-19.40.44:298][468]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.08-19.40.45:045][554]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.40.45:045][554]LogWorld: BeginTearingDown for /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_MainMenu
+[2026.12.08-19.40.45:045][554]LogWorld: UWorld::CleanupWorld for LV_MainMenu, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.40.45:045][554]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.40.45:046][554]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.08-19.40.45:052][554]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.40.45:083][554]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.08-19.40.45:083][554]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 33
+[2026.12.08-19.40.45:084][554]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=33, StreamState=4
+[2026.12.08-19.40.45:088][554]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.08-19.40.45:093][554]LogUObjectHash: Compacting FUObjectHashTables data took   1.38ms
+[2026.12.08-19.40.45:124][555]LogPlayLevel: Display: Destroying online subsystem :Context_41
+[2026.12.08-19.43.00:773][125]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5178.628418
+[2026.12.08-19.43.01:773][128]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.08-19.43.01:773][128]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5179.295410, Update Interval: 340.562744
+[2026.12.08-19.49.28:439][529]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5566.276367
+[2026.12.08-19.49.29:439][532]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.08-19.49.29:439][532]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5566.943359, Update Interval: 349.132355
+[2026.12.08-19.51.13:475][314]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.08-19.51.13:500][314]LogFileHelpers: Saving Package: /Game/_Abbys_Work/Blueprints/GameComponents/WBP_RaceEnd
+[2026.12.08-19.51.13:501][314]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/_Abbys_Work/Blueprints/GameComponents/WBP_RaceEnd] ([2] browsable assets)...
+[2026.12.08-19.51.13:515][314]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/_Abbys_Work/Blueprints/GameComponents/WBP_RaceEnd.WBP_RaceEnd]
+[2026.12.08-19.51.13:515][314]OBJ SavePackage: Finished generating thumbnails for package [/Game/_Abbys_Work/Blueprints/GameComponents/WBP_RaceEnd]
+[2026.12.08-19.51.13:549][314]LogSavePackage: Moving output files for package: /Game/_Abbys_Work/Blueprints/GameComponents/WBP_RaceEnd
+[2026.12.08-19.51.13:549][314]LogSavePackage: Moving '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Saved/WBP_RaceEnd7C7191AD45545978B37FCA87A79B974B.tmp' to '../../../../../Users/azeibert/Documents/GitHub/CAGD370_Group1_Biking/CAGD370_Biking/Content/_Abbys_Work/Blueprints/GameComponents/WBP_RaceEnd.uasset'
+[2026.12.08-19.51.13:556][314]LogFileHelpers: InternalPromptForCheckoutAndSave took 80.819 ms (total: 3.59 sec)
+[2026.12.08-19.51.13:584][314]LogContentValidation: Enabled validators:
+[2026.12.08-19.51.13:584][314]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.08-19.51.13:584][314]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.08-19.51.13:584][314]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.08-19.51.13:584][314]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.08-19.51.13:584][314]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.08-19.51.13:584][314]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.08-19.51.13:584][314]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.08-19.51.13:584][314]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.08-19.51.13:584][314]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.08-19.51.13:584][314]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.08-19.51.13:584][314]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.08-19.51.13:585][314]AssetCheck: /Game/_Abbys_Work/Blueprints/GameComponents/WBP_RaceEnd Validating asset
+[2026.12.08-19.51.13:585][314]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.08-19.51.13:585][314]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.08-19.51.13:585][314]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.08-19.51.13:585][314]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.08-19.51.13:585][314]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.08-19.51.13:585][314]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.08-19.51.13:585][314]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.08-19.51.13:585][314]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.08-19.51.13:585][314]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.08-19.51.13:585][314]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.08-19.51.14:605][397]LogSlate: Window 'BP_Bike' being destroyed
+[2026.12.08-19.51.14:612][397]LogSlate: Window 'BP_Bike' being destroyed
+[2026.12.08-19.51.14:619][397]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.51.14:619][397]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.51.14:876][397]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.51.14:876][397]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.51.15:047][397]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.51.15:047][397]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.51.15:057][397]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.51.15:057][397]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.51.15:100][397]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.12.08-19.51.15:100][397]LogWorld: UWorld::CleanupWorld for World_22, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.51.15:100][397]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.51.15:286][397]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.12.08-19.51.15:286][397]LogWorld: UWorld::CleanupWorld for World_82, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.51.15:286][397]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.51.15:352][397]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.12.08-19.51.15:353][397]LogWorld: UWorld::CleanupWorld for World_96, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.51.15:353][397]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.51.15:705][397]LogUObjectHash: Compacting FUObjectHashTables data took   1.70ms
+[2026.12.08-19.51.16:885][530]LogUObjectHash: Compacting FUObjectHashTables data took   1.40ms
+[2026.12.08-19.51.16:932][530]LogStall: Shutdown...
+[2026.12.08-19.51.16:937][530]LogStall: Shutdown complete.
+[2026.12.08-19.51.16:949][530]LogSlate: Window 'CAGD370_Biking - Unreal Editor' being destroyed
+[2026.12.08-19.51.17:840][530]Cmd: QUIT_EDITOR
+[2026.12.08-19.51.17:840][531]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.12.08-19.51.17:848][531]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.08-19.51.17:848][531]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.12.08-19.51.17:848][531]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.12.08-19.51.17:857][531]LogWorld: UWorld::CleanupWorld for MovementTestMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.51.17:857][531]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.51.17:858][531]LogMovieScene: USequencerBakeSubsystem subsystem deinitialized.
+[2026.12.08-19.51.17:871][531]LogToolsetRegistry: Display: Unregistering Toolset ToolsetRegistry.AgentSkillToolset
+[2026.12.08-19.51.17:872][531]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.12.08-19.51.17:901][531]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.12.08-19.51.17:930][531]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.08-19.51.17:930][531]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.08-19.51.17:937][531]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.12.08-19.51.17:944][531]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.12.08-19.51.18:146][531]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerWasapi)...
+[2026.12.08-19.51.18:146][531]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.08-19.51.18:146][531]LogAudio: Display: Audio Device unregistered from world 'MovementTestMap'.
+[2026.12.08-19.51.18:146][531]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.12.08-19.51.18:146][531]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=1, StreamState=4
+[2026.12.08-19.51.18:154][531]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.08-19.51.18:165][531]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.12.08-19.51.18:165][531]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.08-19.51.18:172][531]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2026.12.08-19.51.18:177][531]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.08-19.51.18:178][531]LogExit: Preparing to exit.
+[2026.12.08-19.51.18:568][531]LogUObjectHash: Compacting FUObjectHashTables data took   1.20ms
+[2026.12.08-19.51.18:687][531]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.08-19.51.18:969][531]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.12.08-19.51.18:969][531]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.08-19.51.18:972][531]LogEditorDataStorage: Deinitializing
+[2026.12.08-19.51.18:974][531]LogEditorDataStorage: De-initializing TEDS Compatibility.
+[2026.12.08-19.51.18:974][531]LogEditorDataStorage: De-initialized TEDS Compatibility.
+[2026.12.08-19.51.18:974][531]LogEditorDataStorage: De-initializing TEDS Core.
+[2026.12.08-19.51.18:974][531]LogEditorDataStorage: Resetting TEDS Core.
+[2026.12.08-19.51.18:978][531]LogEditorDataStorage: Reset TEDS Core.
+[2026.12.08-19.51.18:978][531]LogEditorDataStorage: De-initialized TEDS Core.
+[2026.12.08-19.51.19:202][531]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.12.08-19.51.19:234][531]LogExit: Editor shut down
+[2026.12.08-19.51.19:242][531]LogExit: Transaction tracking system shut down
+[2026.12.08-19.51.19:391][531]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.12.08-19.51.19:391][531]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.12.08-19.51.19:405][531]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.12.08-19.51.19:406][531]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.12.08-19.51.19:563][531]LogExit: Object subsystem successfully closed.
+[2026.12.08-19.51.19:607][531]LogShaderCompilers: Display: Exiting ShaderCompilingThread
+[2026.12.08-19.51.19:747][531]LogObjectProfiler: Shutdown
+[2026.12.08-19.51.19:747][531]LogMemoryProfiler: Shutdown
+[2026.12.08-19.51.19:747][531]LogNetworkingProfiler: Shutdown
+[2026.12.08-19.51.19:747][531]LogLoadingProfiler: Shutdown
+[2026.12.08-19.51.19:747][531]LogTimingProfiler: Shutdown
+[2026.12.08-19.51.19:748][531]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.12.08-19.51.19:748][531]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.12.08-19.51.19:748][531]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDCameraTracesExtension] ...
+[2026.12.08-19.51.19:748][531]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDParticleExtraDataExtension] ...
+[2026.12.08-19.51.19:748][531]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FPerformanceMetricsExtension] ...
+[2026.12.08-19.51.20:165][531]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.12.08-19.51.20:165][531]RenderDocPlugin: plugin has been unloaded.
+[2026.12.08-19.51.20:173][531]LogNFORDenoise: NFORDenoise function shutting down
+[2026.12.08-19.51.20:178][531]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2026.12.08-19.51.20:178][531]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BE5285EB9-472D-C3E8-1E7A-668B938743AA%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.8.0-55116800%2B%2B%2BUE5%2BRelease-5.8&UserID=8db36592425500a690872bad005c9c1f%7C%7C2e3a6201-782c-4670-bc54-fa8f01f8e6b9&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2026.12.08-19.51.20:724][531]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2026.12.08-19.51.20:725][531]LogXGEController: Cleaning working directory: C:/Users/azeibert/AppData/Local/Temp/UnrealXGEWorkingDir/
+[2026.12.08-19.51.20:727][531]LogPakFile: Destroying PakPlatformFile
+[2026.12.08-19.51.21:001][531]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.12.08-19.51.21:079][531]LogExit: Exiting.
+[2026.12.08-19.51.21:108][531]Log file closed, 12/08/26 11:51:21
