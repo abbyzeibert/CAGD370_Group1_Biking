@@ -104,9 +104,25 @@
 			]
 		},
 		{
+			"ShaderMapHash": "6487F3B52BE7C681",
+			"Assets": [
+				"/Game/_Diegos_Work/_assets/_textures/dirt_diff_4k_Mat",
+				"/Game/_Diegos_Work/_assets/_textures/marble_cliff_05_diff_4k_Mat",
+				"/Game/_Diegos_Work/_assets/_textures/rock_face_03_diff_4k_Mat",
+				"/Game/_Diegos_Work/_assets/_textures/rocky_terrain_03_diff_4k_Mat",
+				"/Game/_Diegos_Work/_assets/_textures/sparse_grass_diff_4k_Mat"
+			]
+		},
+		{
 			"ShaderMapHash": "727F72A430697F09",
 			"Assets": [
 				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "443F60E530DF07E3",
+			"Assets": [
+				"/Game/Levels/_Lvl3"
 			]
 		},
 		{
@@ -125,6 +141,12 @@
 			"ShaderMapHash": "C4DDCD6B346EB24C",
 			"Assets": [
 				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "08D6C7D835050720",
+			"Assets": [
+				"/Game/Levels/_Lvl2"
 			]
 		},
 		{
@@ -172,7 +194,6 @@
 		{
 			"ShaderMapHash": "48EC2EE2401EAFFF",
 			"Assets": [
-				"/Engine/EngineMaterials/Widget3DPassThrough",
 				"/Engine/EngineMaterials/Widget3DPassThrough_Translucent_OneSided"
 			]
 		},
@@ -227,7 +248,6 @@
 		{
 			"ShaderMapHash": "69F8A94254354A1D",
 			"Assets": [
-				"/Engine/EditorLandscapeResources/MaskBrushMaterial",
 				"/Engine/EditorLandscapeResources/MaskBrushMaterial_MaskedRegion"
 			]
 		},
@@ -316,6 +336,13 @@
 			]
 		},
 		{
+			"ShaderMapHash": "7D3030AD744D6284",
+			"Assets": [
+				"/Game/_Diegos_Work/_assets/_materials/m_check2",
+				"/Game/_Diegos_Work/_assets/_materials/m_house"
+			]
+		},
+		{
 			"ShaderMapHash": "0A5D3A0475785F19",
 			"Assets": [
 				"/InterchangeAssets/gltf/MaterialInstances/MI_Transmission_DS"
@@ -400,6 +427,12 @@
 			]
 		},
 		{
+			"ShaderMapHash": "63D3E8DA8F60B2ED",
+			"Assets": [
+				"/Game/Levels/_Lvl2"
+			]
+		},
+		{
 			"ShaderMapHash": "D062631E90787910",
 			"Assets": [
 				"/Engine/EngineMaterials/PPM_DefaultCalibrationGrayscale"
@@ -409,6 +442,12 @@
 			"ShaderMapHash": "10AFB2BB94A162C6",
 			"Assets": [
 				"/HairStrands/Materials/HairDebugMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "815F6FAC97688867",
+			"Assets": [
+				"/Game/_Diegos_Work/_assets/_materials/m_master"
 			]
 		},
 		{
@@ -433,12 +472,6 @@
 			"ShaderMapHash": "E0A48841B0391131",
 			"Assets": [
 				"/Engine/EngineMaterials/Widget3DPassThrough_Opaque"
-			]
-		},
-		{
-			"ShaderMapHash": "53980A67B050593B",
-			"Assets": [
-				"/InterchangeAssets/Materials/FBXLegacyLambertSurfaceMaterial"
 			]
 		},
 		{
@@ -500,6 +533,12 @@
 			"ShaderMapHash": "911A2D68C5042CA8",
 			"Assets": [
 				"/Engine/EngineMaterials/WorldGridMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "9B8CE981C630AD6C",
+			"Assets": [
+				"/Game/Levels/_Lvl2"
 			]
 		},
 		{
@@ -575,6 +614,13 @@
 			]
 		},
 		{
+			"ShaderMapHash": "DA754E88DC9F86EF",
+			"Assets": [
+				"/Game/Levels/_Lvl1",
+				"/Game/Levels/_Lvl3"
+			]
+		},
+		{
 			"ShaderMapHash": "91420EC5DFB8B19F",
 			"Assets": [
 				"/Engine/EngineMaterials/FlattenMaterial_WS_Normal_VT"
@@ -611,17 +657,29 @@
 			]
 		},
 		{
+			"ShaderMapHash": "DB37CC44EE988E8E",
+			"Assets": [
+				"/Engine/EngineMaterials/LineSetComponentMaterial"
+			]
+		},
+		{
 			"ShaderMapHash": "B011E571EEBC6A75",
 			"Assets": [
 				"/ControlRig/M_Manip"
 			]
 		},
 		{
+			"ShaderMapHash": "9DB75DAAF4B2AB62",
+			"Assets": [
+				"/Game/_Diegos_Work/_assets/_materials/_landscape_mats/m_landscape_lvl1",
+				"/Game/_Diegos_Work/_assets/_materials/_landscape_mats/m_landscape_lvl2",
+				"/Game/_Diegos_Work/_assets/_materials/_landscape_mats/m_landscape_lvl3"
+			]
+		},
+		{
 			"ShaderMapHash": "C2E595B2F5125572",
 			"Assets": [
-				"/Game/_Abbys_Work/Levels/MovementTestMap",
-				"/Game/Levels/_Lvl1",
-				"/Game/Levels/_Lvl2"
+				"/Game/_Abbys_Work/Levels/TutorialMap"
 			]
 		},
 		{

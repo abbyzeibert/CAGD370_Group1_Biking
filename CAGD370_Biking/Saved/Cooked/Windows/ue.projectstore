@@ -4,17 +4,17 @@
 		"islocalhost": true,
 		"hostname": "[::1]",
 		"remotehostnames": [
-			"100.64.4.158",
-			"hostname://DESKTOP-4FA0AFC"
+			"132.241.18.148",
+			"hostname://X02019-OCNL136.csuchico.edu"
 		],
 		"hostport": 8558,
 		"hostauth":
 		{
 			"type": "password",
 			"username": "ue",
-			"password": "99608E7F4A3354A5E9ECADB57BD19847"
+			"password": "B376BDEE42F9D93E6F1007A66FACF061"
 		},
-		"projectid": "CAGD370_Biking.c106c540",
+		"projectid": "CAGD370_Biking.76cb3f50",
 		"oplogid": "Windows"
 	}
 }
