@@ -10653,3 +10653,1018 @@ Make sure '/Game/_Abbys_Work/Blueprints/BP_Bike.BP_Bike_C' has been compiled for
 [2026.12.10-00.54.20:068][639]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
 [2026.12.10-00.54.20:438][640]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
 [2026.12.10-00.54.20:724][641]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.21:057][642]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.21:391][643]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.21:724][644]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.22:057][645]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.22:390][646]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.22:723][647]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.23:059][648]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.23:390][649]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.23:724][650]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.24:058][651]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.24:391][652]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.24:726][653]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.25:058][654]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.25:391][655]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.25:723][656]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.26:079][657]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.26:390][658]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.26:725][659]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.27:069][660]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.27:391][661]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.27:759][662]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.28:055][663]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.28:392][664]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.28:723][665]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.29:058][666]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.29:397][667]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.29:726][668]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.30:058][669]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.30:391][670]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.30:738][671]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.31:063][672]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.31:391][673]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.31:733][675]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.32:059][675]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.32:391][676]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.32:765][677]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.33:060][678]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.33:394][679]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.33:725][680]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.34:059][681]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.34:391][682]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.34:726][683]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.35:058][684]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.35:392][685]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.35:725][686]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.36:060][687]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.36:392][688]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.36:725][689]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.37:060][690]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.37:395][691]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.37:758][692]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:062][693]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:092][694]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:116][695]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:127][696]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:147][697]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:160][698]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:177][699]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:195][700]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:211][701]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:228][702]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:245][703]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:262][704]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:278][705]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:293][706]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:310][707]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:328][708]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:346][709]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:362][710]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:378][711]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:394][712]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:416][713]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:430][714]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:445][715]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:460][716]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:478][717]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:494][718]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:510][719]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:527][720]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:544][721]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:559][722]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:576][723]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:594][724]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:611][725]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:628][726]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:644][727]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:659][728]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:676][729]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:693][730]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:710][731]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:726][732]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:743][733]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:760][734]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:777][735]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:794][736]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:809][737]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:828][738]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:843][739]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:860][740]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:875][741]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:894][742]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:909][743]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:926][744]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:943][745]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:960][746]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:975][747]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.38:993][748]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:009][749]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:026][750]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:043][751]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:061][752]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:077][753]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:093][754]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:110][755]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:128][756]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:143][757]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:160][758]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:177][759]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:194][760]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:210][761]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:226][762]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:243][763]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:260][764]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:284][765]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:298][766]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:312][767]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:329][768]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:351][769]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:361][770]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:379][771]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:398][772]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:413][773]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:430][774]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:446][775]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:465][776]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] LV3
+[2026.12.10-00.54.39:515][777]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-00.54.39:515][777]LogWorld: BeginTearingDown for /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_ScoreCard
+[2026.12.10-00.54.39:515][777]LogWorld: UWorld::CleanupWorld for LV_ScoreCard, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-00.54.39:515][777]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-00.54.39:516][777]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.10-00.54.39:520][777]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-00.54.39:568][777]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-00.54.39:569][777]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 15
+[2026.12.10-00.54.39:569][777]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=15, StreamState=4
+[2026.12.10-00.54.39:578][777]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.10-00.54.39:585][777]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2026.12.10-00.54.40:998][778]LogPlayLevel: Display: Destroying online subsystem :Context_30
+[2026.12.10-00.55.02:127][932]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/_Abbys_Work/Blueprints/SaveObjects/BP_Score.BP_Score
+[2026.12.10-00.55.07:937][238]LogWorld: UWorld::CleanupWorld for World_31, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-00.55.07:937][238]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-00.55.08:070][238]LogUObjectHash: Compacting FUObjectHashTables data took   1.50ms
+[2026.12.10-00.55.29:988][590]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.12.10-00.55.29:988][590]LogWorld: UWorld::CleanupWorld for World_41, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-00.55.29:988][590]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-00.55.30:090][590]LogUObjectHash: Compacting FUObjectHashTables data took   1.55ms
+[2026.12.10-00.55.32:371][717]LogSlate: Window 'WBP_RaceEnd' being destroyed
+[2026.12.10-00.55.32:391][717]LogSlate: Window 'WBP_RaceEnd' being destroyed
+[2026.12.10-00.55.32:483][717]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-00.55.32:483][717]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-00.55.32:494][717]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-00.55.32:494][717]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-00.55.32:551][717]LogWorld: UWorld::CleanupWorld for World_12, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-00.55.32:552][717]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-00.55.32:697][717]LogWorld: UWorld::CleanupWorld for World_18, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-00.55.32:697][717]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-00.55.32:710][717]LogWorld: UWorld::CleanupWorld for World_17, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-00.55.32:710][717]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-00.55.32:826][717]LogUObjectHash: Compacting FUObjectHashTables data took   2.29ms
+[2026.12.10-00.55.34:948][839]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/_Abbys_Work/Blueprints/SaveObjects/BP_LevelScores.BP_LevelScores
+[2026.12.10-00.55.41:961][200]LogSlate: Window 'BP_LevelScores' being destroyed
+[2026.12.10-00.55.41:976][200]LogSlate: Window 'BP_LevelScores' being destroyed
+[2026.12.10-00.55.41:986][200]LogWorld: UWorld::CleanupWorld for World_42, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-00.55.41:986][200]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-00.55.42:097][200]LogUObjectHash: Compacting FUObjectHashTables data took   2.25ms
+[2026.12.10-00.59.23:191][157]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4624.587891
+[2026.12.10-00.59.24:190][159]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.10-00.59.24:190][159]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4625.253906, Update Interval: 337.329010
+[2026.12.10-01.05.14:810][360]LogAssetEditorSubsystem: Opening Asset editor for WidgetBlueprint /Game/_Tophers_Work/_Blueprints/WBP_HighScoreScreen.WBP_HighScoreScreen
+[2026.12.10-01.05.36:186][339]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4997.578125
+[2026.12.10-01.05.36:341][347]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.10-01.05.36:341][347]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4997.711914, Update Interval: 319.556274
+[2026.12.10-01.06.29:452][211]LogBlueprint: Compiling Blueprint '/Game/_Tophers_Work/_Blueprints/WBP_HighScoreScreen.WBP_HighScoreScreen'
+[2026.12.10-01.06.29:602][211]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2026.12.10-01.06.58:090][869]LogBlueprint: Compiling Blueprint '/Game/_Tophers_Work/_Blueprints/WBP_HighScoreScreen.WBP_HighScoreScreen'
+[2026.12.10-01.06.58:206][869]LogUObjectHash: Compacting FUObjectHashTables data took   1.49ms
+[2026.12.10-01.07.02:878][ 96]LogBlueprint: Compiling Blueprint '/Game/_Tophers_Work/_Blueprints/WBP_HighScoreScreen.WBP_HighScoreScreen'
+[2026.12.10-01.07.02:974][ 96]LogUObjectHash: Compacting FUObjectHashTables data took   1.80ms
+[2026.12.10-01.07.04:129][146]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.10-01.07.04:167][146]LogFileHelpers: Saving Package: /Game/_Tophers_Work/_Blueprints/WBP_HighScoreScreen
+[2026.12.10-01.07.04:167][146]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/_Tophers_Work/_Blueprints/WBP_HighScoreScreen] ([2] browsable assets)...
+[2026.12.10-01.07.04:171][146]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/_Tophers_Work/_Blueprints/WBP_HighScoreScreen.WBP_HighScoreScreen]
+[2026.12.10-01.07.04:171][146]OBJ SavePackage: Finished generating thumbnails for package [/Game/_Tophers_Work/_Blueprints/WBP_HighScoreScreen]
+[2026.12.10-01.07.04:215][146]LogSavePackage: Moving output files for package: /Game/_Tophers_Work/_Blueprints/WBP_HighScoreScreen
+[2026.12.10-01.07.04:215][146]LogSavePackage: Moving '../../../../../Documents(Not Onedrive)/GitHub/CAGD370_Group4_Biking/CAGD370_Biking/Saved/WBP_HighScoreScreen85236B55409854D71FAD5C83B154C800.tmp' to '../../../../../Documents(Not Onedrive)/GitHub/CAGD370_Group4_Biking/CAGD370_Biking/Content/_Tophers_Work/_Blueprints/WBP_HighScoreScreen.uasset'
+[2026.12.10-01.07.04:227][146]LogFileHelpers: InternalPromptForCheckoutAndSave took 97.682 ms (total: 2.13 sec)
+[2026.12.10-01.07.04:270][146]LogContentValidation: Enabled validators:
+[2026.12.10-01.07.04:271][146]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.10-01.07.04:271][146]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.10-01.07.04:271][146]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.10-01.07.04:271][146]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.10-01.07.04:271][146]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.10-01.07.04:271][146]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.10-01.07.04:271][146]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.10-01.07.04:271][146]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.10-01.07.04:271][146]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.10-01.07.04:271][146]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.10-01.07.04:271][146]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.10-01.07.04:272][146]AssetCheck: /Game/_Tophers_Work/_Blueprints/WBP_HighScoreScreen Validating asset
+[2026.12.10-01.07.04:272][146]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.10-01.07.04:272][146]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.10-01.07.04:272][146]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.10-01.07.04:272][146]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.10-01.07.04:272][146]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.10-01.07.04:272][146]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.10-01.07.04:272][146]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.10-01.07.04:272][146]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 1
+[2026.12.10-01.07.04:272][146]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.10-01.07.04:272][146]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.10-01.07.06:289][258]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.10-01.07.06:301][258]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.10-01.07.06:301][258]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.10-01.07.06:301][258]LogPlayLevel: Creating play world package: /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_ScoreCard
+[2026.12.10-01.07.06:302][258]LogPlayLevel: PIE: StaticDuplicateObject took: (0.000964s)
+[2026.12.10-01.07.06:302][258]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_Tophers_Work/_Levels/LV_ScoreCard.LV_ScoreCard to /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_ScoreCard.LV_ScoreCard (0.001012s)
+[2026.12.10-01.07.06:386][258]LogUObjectHash: Compacting FUObjectHashTables data took   1.61ms
+[2026.12.10-01.07.06:393][258]LogStreaming: Warning: Failed to read file '../../../../../Documents(Not Onedrive)/GitHub/CAGD370_Group4_Biking/CAGD370_Biking/Saved/SaveGames/LV2Scores.sav' error.
+[2026.12.10-01.07.06:393][258]LogStreaming: Warning: Failed to read file '../../../../../Documents(Not Onedrive)/GitHub/CAGD370_Group4_Biking/CAGD370_Biking/Saved/SaveGames/LV3Scores.sav' error.
+[2026.12.10-01.07.06:393][258]LogChaosDD: Creating Chaos Debug Draw Scene for world LV_ScoreCard
+[2026.12.10-01.07.06:396][258]LogPlayLevel: PIE: World Init took: (0.002469s)
+[2026.12.10-01.07.06:396][258]LogAudio: Display: Creating Audio Device:                 Id: 16, Scope: Unique, Realtime: True
+[2026.12.10-01.07.06:396][258]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.10-01.07.06:396][258]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.10-01.07.06:396][258]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.10-01.07.06:396][258]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.10-01.07.06:396][258]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.10-01.07.06:396][258]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.10-01.07.06:396][258]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.10-01.07.06:396][258]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.10-01.07.06:396][258]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.10-01.07.06:396][258]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.10-01.07.06:396][258]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.10-01.07.06:396][258]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.10-01.07.06:396][258]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.10-01.07.06:410][258]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (Realtek(R) Audio)'
+[2026.12.10-01.07.06:411][258]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.10-01.07.06:415][258]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (Realtek(R) Audio)'
+[2026.12.10-01.07.06:417][258]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.10-01.07.06:419][258]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (Realtek(R) Audio)'
+[2026.12.10-01.07.06:420][258]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.10-01.07.06:426][258]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.10-01.07.06:426][258]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.10-01.07.06:426][258]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.10-01.07.06:427][258]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.10-01.07.06:442][258]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.10-01.07.06:442][258]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.10-01.07.06:442][258]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.10-01.07.06:442][258]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.12.10-01.07.06:442][258]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.10-01.07.06:442][258]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.10-01.07.06:442][258]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.10-01.07.06:443][258]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=16
+[2026.12.10-01.07.06:446][258]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=16
+[2026.12.10-01.07.06:449][258]LogInit: FAudioDevice initialized with ID 16.
+[2026.12.10-01.07.06:449][258]LogAudio: Display: Audio Device (ID: 16) registered with world 'LV_ScoreCard'.
+[2026.12.10-01.07.06:449][258]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 16
+[2026.12.10-01.07.06:450][258]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-01.07.06:457][258]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.10-01.07.06:457][258]LogWorld: Bringing World /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_ScoreCard.LV_ScoreCard up for play (max tick rate 60) at 2026.12.09-17.07.06
+[2026.12.10-01.07.06:457][258]LogWorld: Bringing up level for play took: 0.000416
+[2026.12.10-01.07.06:460][258]LogOnline: OSS: Created online subsystem instance for: :Context_35
+[2026.12.10-01.07.06:461][258]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.10-01.07.06:464][258]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.10-01.07.06:464][258]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.10-01.07.06:464][258]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.10-01.07.06:464][258]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.10-01.07.06:464][258]PIE: Server logged in
+[2026.12.10-01.07.06:469][258]PIE: Play in editor total start time 0.169 seconds.
+[2026.12.10-01.07.06:480][258]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.10-01.07.06:483][258]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:506][259]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:514][260]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:531][261]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:547][262]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:564][263]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:580][264]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:597][265]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:615][266]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:630][267]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:650][268]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:665][269]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:682][270]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:698][271]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:714][272]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:730][273]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:747][274]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:766][275]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:786][276]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:797][277]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:816][278]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:834][279]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:847][280]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:865][281]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:883][282]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:897][283]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:916][284]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:932][285]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:948][286]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:965][287]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.06:982][288]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:003][289]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:015][290]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:031][291]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:048][292]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:066][293]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:082][294]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:098][295]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:115][296]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:131][297]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:149][298]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:165][299]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:181][300]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:197][301]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:217][302]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:230][303]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:247][304]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:265][305]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:282][306]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:299][307]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:315][308]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:333][309]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:348][310]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:368][311]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:381][312]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:399][313]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:415][314]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:431][315]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:448][316]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:465][317]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:482][318]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:498][319]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:515][320]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:531][321]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:548][322]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:565][323]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:582][324]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:598][325]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:615][326]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:635][327]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:648][328]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:666][329]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:681][330]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:697][331]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:715][332]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:733][333]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:747][334]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:764][335]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:781][336]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:797][337]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:814][338]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:830][339]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:847][340]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:866][341]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:880][342]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:898][343]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:914][344]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:930][345]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:948][346]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:964][347]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:981][348]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.07:997][349]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:015][350]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:031][351]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:048][352]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:064][353]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:082][354]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:098][355]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:114][356]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:130][357]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:148][358]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:165][359]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:181][360]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:198][361]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:214][362]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:231][363]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:247][364]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:264][365]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:282][366]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:297][367]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:315][368]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:331][369]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:348][370]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:363][371]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:381][372]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:399][373]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:415][374]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:432][375]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:448][376]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:465][377]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:481][378]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:497][379]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:515][380]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:531][381]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:548][382]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:565][383]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:582][384]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:598][385]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:614][386]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:631][387]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:648][388]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:666][389]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:683][390]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:698][391]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:714][392]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:732][393]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:748][394]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:767][395]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:782][396]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:799][397]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:816][398]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:832][399]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:851][400]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:866][401]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:883][402]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:900][403]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:916][404]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:932][405]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:948][406]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:966][407]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:983][408]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.08:998][409]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:016][410]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:032][411]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:049][412]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:065][413]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:084][414]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:098][415]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:115][416]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:133][417]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:149][418]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:164][419]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:182][420]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:198][421]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:216][422]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:234][423]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:248][424]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:266][425]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:282][426]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:298][427]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:315][428]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:335][429]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:348][430]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:365][431]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:381][432]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:400][433]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:416][434]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:432][435]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:448][436]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:466][437]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:482][438]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:500][439]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:516][440]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:532][441]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:550][442]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:568][443]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:580][444]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:599][445]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:614][446]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:632][447]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:650][448]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:667][449]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:682][450]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:698][451]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:716][452]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:735][453]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:750][454]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:765][455]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:783][456]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:800][457]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:817][458]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:833][459]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:848][460]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:867][461]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:882][462]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:898][463]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:915][464]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:931][465]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:947][466]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:967][467]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:984][468]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.09:999][469]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:015][470]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:031][471]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:049][472]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:065][473]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:082][474]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:100][475]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:115][476]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:134][477]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:148][478]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:166][479]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:181][480]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:198][481]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:216][482]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:233][483]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:249][484]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:265][485]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:283][486]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:298][487]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:316][488]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:335][489]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:348][490]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:366][491]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:386][492]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:398][493]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:416][494]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:433][495]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:448][496]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:467][497]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:482][498]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:500][499]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:516][500]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:532][501]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:550][502]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:565][503]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:583][504]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:601][505]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:615][506]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:634][507]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:651][508]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:665][509]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:682][510]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:701][511]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:716][512]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:733][513]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:752][514]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:766][515]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:782][516]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:798][517]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:817][518]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:833][519]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:848][520]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:866][521]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:885][522]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:898][523]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:915][524]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:932][525]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:953][526]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:966][527]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:984][528]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.10:999][529]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:016][530]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:032][531]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:049][532]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:068][533]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:084][534]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:100][535]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:115][536]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:134][537]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:149][538]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:168][539]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:183][540]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:200][541]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:217][542]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:233][543]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:250][544]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:266][545]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:283][546]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:299][547]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:318][548]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:336][549]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:349][550]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:365][551]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:382][552]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:399][553]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:416][554]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:433][555]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:453][556]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:466][557]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:484][558]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:499][559]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:516][560]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:535][561]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:551][562]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:567][563]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:582][564]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:598][565]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:618][566]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:640][567]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:653][568]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:668][569]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:684][570]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:700][571]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:717][572]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:735][573]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:750][574]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:766][575]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:787][576]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:801][577]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:819][578]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:836][579]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:851][580]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.11:903][581]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-01.07.11:903][581]LogWorld: BeginTearingDown for /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_ScoreCard
+[2026.12.10-01.07.11:903][581]LogWorld: UWorld::CleanupWorld for LV_ScoreCard, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-01.07.11:904][581]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-01.07.11:905][581]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.10-01.07.11:908][581]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-01.07.11:945][581]LogAudio: Display: Audio Device unregistered from world 'LV_ScoreCard'.
+[2026.12.10-01.07.11:945][581]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 16
+[2026.12.10-01.07.11:945][581]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=16, StreamState=4
+[2026.12.10-01.07.11:956][581]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.10-01.07.11:967][581]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-01.07.11:970][581]LogUObjectHash: Compacting FUObjectHashTables data took   1.73ms
+[2026.12.10-01.07.12:015][582]LogPlayLevel: Display: Destroying online subsystem :Context_35
+[2026.12.10-01.07.29:204][552]LogBlueprint: Compiling Blueprint '/Game/_Tophers_Work/_Blueprints/WBP_HighScoreScreen.WBP_HighScoreScreen'
+[2026.12.10-01.07.29:310][552]LogUObjectHash: Compacting FUObjectHashTables data took   1.39ms
+[2026.12.10-01.07.31:969][703]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.10-01.07.31:979][703]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.10-01.07.31:979][703]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.10-01.07.31:979][703]LogPlayLevel: Creating play world package: /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_ScoreCard
+[2026.12.10-01.07.31:980][703]LogPlayLevel: PIE: StaticDuplicateObject took: (0.000856s)
+[2026.12.10-01.07.31:980][703]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_Tophers_Work/_Levels/LV_ScoreCard.LV_ScoreCard to /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_ScoreCard.LV_ScoreCard (0.000903s)
+[2026.12.10-01.07.32:009][703]LogUObjectHash: Compacting FUObjectHashTables data took   1.27ms
+[2026.12.10-01.07.32:015][703]LogStreaming: Warning: Failed to read file '../../../../../Documents(Not Onedrive)/GitHub/CAGD370_Group4_Biking/CAGD370_Biking/Saved/SaveGames/LV2Scores.sav' error.
+[2026.12.10-01.07.32:015][703]LogStreaming: Warning: Failed to read file '../../../../../Documents(Not Onedrive)/GitHub/CAGD370_Group4_Biking/CAGD370_Biking/Saved/SaveGames/LV3Scores.sav' error.
+[2026.12.10-01.07.32:015][703]LogChaosDD: Creating Chaos Debug Draw Scene for world LV_ScoreCard
+[2026.12.10-01.07.32:018][703]LogPlayLevel: PIE: World Init took: (0.002660s)
+[2026.12.10-01.07.32:018][703]LogAudio: Display: Creating Audio Device:                 Id: 17, Scope: Unique, Realtime: True
+[2026.12.10-01.07.32:018][703]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.10-01.07.32:018][703]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.10-01.07.32:018][703]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.10-01.07.32:018][703]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.10-01.07.32:018][703]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.10-01.07.32:018][703]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.10-01.07.32:018][703]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.10-01.07.32:018][703]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.10-01.07.32:018][703]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.10-01.07.32:018][703]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.10-01.07.32:018][703]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.10-01.07.32:018][703]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.10-01.07.32:018][703]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.10-01.07.32:031][703]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='Speakers (Realtek(R) Audio)'
+[2026.12.10-01.07.32:032][703]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.10-01.07.32:035][703]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='Speakers (Realtek(R) Audio)'
+[2026.12.10-01.07.32:037][703]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.10-01.07.32:040][703]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (Realtek(R) Audio)'
+[2026.12.10-01.07.32:041][703]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone Array (Intel® Smart Sound Technology for Digital Microphones)'
+[2026.12.10-01.07.32:046][703]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.10-01.07.32:046][703]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.10-01.07.32:046][703]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.10-01.07.32:048][703]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.10-01.07.32:088][703]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.10-01.07.32:088][703]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.10-01.07.32:092][703]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.10-01.07.32:092][703]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.12.10-01.07.32:093][703]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.10-01.07.32:093][703]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.10-01.07.32:093][703]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.10-01.07.32:094][703]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=17
+[2026.12.10-01.07.32:096][703]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=17
+[2026.12.10-01.07.32:100][703]LogInit: FAudioDevice initialized with ID 17.
+[2026.12.10-01.07.32:100][703]LogAudio: Display: Audio Device (ID: 17) registered with world 'LV_ScoreCard'.
+[2026.12.10-01.07.32:100][703]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 17
+[2026.12.10-01.07.32:100][703]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-01.07.32:106][703]LogLoad: Game class is 'BP_GameMode_C'
+[2026.12.10-01.07.32:106][703]LogWorld: Bringing World /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_ScoreCard.LV_ScoreCard up for play (max tick rate 60) at 2026.12.09-17.07.32
+[2026.12.10-01.07.32:107][703]LogWorld: Bringing up level for play took: 0.000396
+[2026.12.10-01.07.32:110][703]LogOnline: OSS: Created online subsystem instance for: :Context_36
+[2026.12.10-01.07.32:111][703]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.10-01.07.32:112][703]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(976)]!
+[2026.12.10-01.07.32:112][703]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.10-01.07.32:112][703]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.10-01.07.32:112][703]LogViewport: Display: Player bShowMouseCursor Changed, False -> True
+[2026.12.10-01.07.32:113][703]PIE: Server logged in
+[2026.12.10-01.07.32:117][703]PIE: Play in editor total start time 0.138 seconds.
+[2026.12.10-01.07.32:127][703]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.10-01.07.32:131][703]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:148][704]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:165][705]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:175][706]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:191][707]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:207][708]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:223][709]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:241][710]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:257][711]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:273][712]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:290][713]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:308][714]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:325][715]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:341][716]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:359][717]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:375][718]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:391][719]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:407][720]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:425][721]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:440][722]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:457][723]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:473][724]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:491][725]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:507][726]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:524][727]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:540][728]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:557][729]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:574][730]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:591][731]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:606][732]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:623][733]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:640][734]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:657][735]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:674][736]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:690][737]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:707][738]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:724][739]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:740][740]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:757][741]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:773][742]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:790][743]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:808][744]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:824][745]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:841][746]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:857][747]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:874][748]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:891][749]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:906][750]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:923][751]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:941][752]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:957][753]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:972][754]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.32:990][755]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:012][756]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:025][757]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:041][758]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:058][759]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:074][760]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:091][761]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:107][762]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:124][763]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:140][764]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:158][765]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:174][766]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:191][767]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:207][768]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:225][769]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:241][770]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:257][771]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:273][772]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:291][773]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:308][774]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:324][775]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:342][776]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:357][777]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:374][778]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:391][779]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:408][780]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:425][781]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:440][782]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:457][783]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:475][784]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:492][785]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:508][786]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:526][787]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:540][788]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:557][789]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:574][790]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:591][791]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:608][792]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:624][793]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:641][794]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:657][795]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:674][796]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:691][797]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:711][798]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:728][799]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:744][800]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:762][801]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:778][802]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:794][803]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:811][804]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:828][805]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:844][806]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:861][807]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:877][808]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:894][809]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:912][810]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:928][811]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:944][812]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:961][813]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:978][814]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.33:994][815]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:012][816]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:029][817]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:044][818]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:061][819]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:077][820]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:094][821]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:111][822]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:129][823]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:146][824]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:161][825]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:179][826]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:196][827]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:211][828]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:228][829]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:244][830]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:261][831]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:279][832]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:295][833]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:311][834]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:328][835]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:344][836]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:361][837]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:378][838]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:395][839]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:411][840]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:429][841]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:445][842]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:462][843]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:477][844]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:494][845]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:511][846]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:528][847]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:545][848]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:562][849]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:578][850]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:595][851]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:612][852]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:628][853]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:646][854]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:661][855]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:678][856]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:696][857]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:712][858]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:728][859]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:744][860]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:761][861]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:780][862]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:795][863]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:811][864]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:829][865]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:845][866]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:861][867]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:878][868]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:896][869]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:911][870]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:928][871]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:944][872]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:961][873]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:978][874]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.34:995][875]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:012][876]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:030][877]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:045][878]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:061][879]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:078][880]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:094][881]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:112][882]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:130][883]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:145][884]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:161][885]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:179][886]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:195][887]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:212][888]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:231][889]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:246][890]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:263][891]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:279][892]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:294][893]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:312][894]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:329][895]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:345][896]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:363][897]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:380][898]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:395][899]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:412][900]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:429][901]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:444][902]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:461][903]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:479][904]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:496][905]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:511][906]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:529][907]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:546][908]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:563][909]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:579][910]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:595][911]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:612][912]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:631][913]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:645][914]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:662][915]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:678][916]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:695][917]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:711][918]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:729][919]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:745][920]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:761][921]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:779][922]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:796][923]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:812][924]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:828][925]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:845][926]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:862][927]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:879][928]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:894][929]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:911][930]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:928][931]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:946][932]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:961][933]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:978][934]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.35:996][935]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:012][936]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:029][937]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:045][938]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:063][939]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:079][940]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:095][941]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:113][942]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:129][943]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:145][944]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:162][945]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:179][946]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:196][947]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:214][948]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:229][949]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:246][950]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:262][951]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:279][952]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:296][953]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:312][954]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:329][955]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:346][956]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:362][957]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:379][958]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:396][959]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:412][960]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:432][961]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:446][962]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:462][963]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:479][964]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:496][965]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:512][966]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:530][967]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:545][968]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:566][969]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:587][970]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:596][971]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:613][972]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:629][973]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:645][974]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:661][975]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:679][976]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:695][977]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:713][978]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:730][979]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:747][980]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:763][981]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:781][982]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:799][983]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:814][984]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:828][985]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:848][986]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:862][987]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:880][988]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:899][989]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:913][990]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:929][991]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:946][992]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:962][993]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:979][994]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.36:995][995]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:014][996]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:030][997]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:045][998]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:063][999]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:079][  0]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:102][  1]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:114][  2]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:129][  3]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:146][  4]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:163][  5]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:179][  6]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:195][  7]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:213][  8]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:230][  9]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:247][ 10]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:263][ 11]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:281][ 12]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:297][ 13]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:313][ 14]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:330][ 15]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:348][ 16]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:365][ 17]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:379][ 18]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:396][ 19]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:412][ 20]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:429][ 21]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:448][ 22]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:462][ 23]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:480][ 24]LogBlueprintUserMessages: [WBP_HighScoreScreen_C_0] Hello
+[2026.12.10-01.07.37:537][ 25]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-01.07.37:537][ 25]LogWorld: BeginTearingDown for /Game/_Tophers_Work/_Levels/UEDPIE_0_LV_ScoreCard
+[2026.12.10-01.07.37:537][ 25]LogWorld: UWorld::CleanupWorld for LV_ScoreCard, bSessionEnded=true, bCleanupResources=true
+[2026.12.10-01.07.37:538][ 25]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-01.07.37:540][ 25]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.10-01.07.37:545][ 25]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.10-01.07.37:576][ 25]LogAudio: Display: Audio Device unregistered from world 'LV_ScoreCard'.
+[2026.12.10-01.07.37:576][ 25]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 17
+[2026.12.10-01.07.37:576][ 25]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=17, StreamState=4
+[2026.12.10-01.07.37:588][ 25]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.10-01.07.37:591][ 25]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.10-01.07.37:593][ 25]LogUObjectHash: Compacting FUObjectHashTables data took   1.34ms
+[2026.12.10-01.07.37:633][ 26]LogPlayLevel: Display: Destroying online subsystem :Context_36
